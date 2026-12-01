@@ -1,0 +1,2210 @@
+{
+  "version": 1,
+  "academicYear": "2026-2027",
+  "updated": "2026-11-30",
+  "links": {
+    "saxionCatalogue": "https://www.saxion.edu/course-catalogue/2026-2027/bachelor?program=12ce2a65-bfe0-11e7-8a09-005056bc19a8",
+    "saxionCourse": "https://www.saxion.edu/course-catalogue/2026-2027/bachelor?program=12ce2a65-bfe0-11e7-8a09-005056bc19a8&course={saxionId}"
+  },
+  "disciplines": {
+    "eng": {
+      "label": "Engineering",
+      "colour": "#60a5fa"
+    },
+    "des": {
+      "label": "Design",
+      "colour": "#4ade80"
+    },
+    "art": {
+      "label": "Art",
+      "colour": "#f472b6"
+    },
+    "pro": {
+      "label": "Projects & professional development",
+      "colour": "#fce8a2"
+    },
+    "all": {
+      "label": "All roles",
+      "colour": "#cbd5e1"
+    },
+    "ele": {
+      "label": "Elective",
+      "colour": "#94a3b8"
+    }
+  },
+  "roles": [
+    {
+      "id": "engineer",
+      "label": "Engineer",
+      "level": "general",
+      "discipline": "eng",
+      "summary": "Builds the game: code, systems and rendering."
+    },
+    {
+      "id": "designer",
+      "label": "Designer",
+      "level": "general",
+      "discipline": "des",
+      "summary": "Shapes the experience: mechanics, systems and story."
+    },
+    {
+      "id": "artist",
+      "label": "Artist",
+      "level": "general",
+      "discipline": "art",
+      "summary": "Creates the look: models, worlds and animation."
+    },
+    {
+      "id": "graphical-engineer",
+      "label": "Graphical engineer",
+      "level": "specific",
+      "parent": "engineer",
+      "summary": "Rendering, shaders and engine technology."
+    },
+    {
+      "id": "gameplay-engineer",
+      "label": "Gameplay engineer",
+      "level": "specific",
+      "parent": "engineer",
+      "summary": "Gameplay code, software architecture and networking."
+    },
+    {
+      "id": "game-designer",
+      "label": "Game designer",
+      "level": "specific",
+      "parent": "designer",
+      "summary": "Core loops, game systems and balancing."
+    },
+    {
+      "id": "narrative-designer",
+      "label": "Narrative designer",
+      "level": "specific",
+      "parent": "designer",
+      "summary": "Interactive stories, narrative systems and immersive experiences."
+    },
+    {
+      "id": "general-artist",
+      "label": "General artist",
+      "level": "specific",
+      "parent": "artist",
+      "summary": "Characters, animation and rigging."
+    },
+    {
+      "id": "environmental-artist",
+      "label": "Environmental artist",
+      "level": "specific",
+      "parent": "artist",
+      "summary": "Environments, procedural art and interactive worlds."
+    }
+  ],
+  "semesters": {
+    "s1": {
+      "label": "Semester 1",
+      "year": 1,
+      "season": "fall",
+      "roleLevel": "general",
+      "everyone": [
+        "unity-fundamentals",
+        "core-skills-1",
+        "pbp-1",
+        "project-frontiers"
+      ],
+      "tracks": {
+        "engineer": {
+          "required": [
+            "programming-fundamentals"
+          ],
+          "chooseOne": [
+            "design-fundamentals",
+            "art-fundamentals"
+          ]
+        },
+        "designer": {
+          "required": [
+            "design-fundamentals"
+          ],
+          "chooseOne": [
+            "programming-fundamentals",
+            "art-fundamentals"
+          ]
+        },
+        "artist": {
+          "required": [
+            "art-fundamentals"
+          ],
+          "chooseOne": [
+            "programming-fundamentals",
+            "design-fundamentals"
+          ]
+        }
+      }
+    },
+    "s2": {
+      "label": "Semester 2",
+      "year": 1,
+      "season": "spring",
+      "roleLevel": "general",
+      "everyone": [
+        "core-skills-2",
+        "pbp-2",
+        "project-new-horizons"
+      ],
+      "tracks": {
+        "engineer": {
+          "required": [
+            "shader-programming",
+            "algorithms"
+          ],
+          "chooseOne": [
+            "game-design",
+            "interactive-storytelling",
+            "sculpting",
+            "environmental-art"
+          ]
+        },
+        "designer": {
+          "required": [
+            "game-design",
+            "interactive-storytelling"
+          ],
+          "chooseOne": [
+            "shader-programming",
+            "algorithms",
+            "sculpting",
+            "environmental-art"
+          ]
+        },
+        "artist": {
+          "required": [
+            "sculpting",
+            "environmental-art"
+          ],
+          "chooseOne": [
+            "shader-programming",
+            "algorithms",
+            "game-design",
+            "interactive-storytelling"
+          ]
+        }
+      }
+    },
+    "s3": {
+      "label": "Semester 3",
+      "year": 2,
+      "season": "fall",
+      "roleLevel": "specific",
+      "everyone": [
+        "core-skills-3",
+        "pbp-3",
+        "project-kickstart"
+      ],
+      "tracks": {
+        "graphical-engineer": {
+          "required": [
+            "software-architecture",
+            "rendering-engines"
+          ],
+          "chooseOne": [
+            "game-systems",
+            "narrative-systems",
+            "procedural-art",
+            "animation"
+          ]
+        },
+        "gameplay-engineer": {
+          "required": [
+            "software-architecture",
+            "rendering-engines"
+          ],
+          "chooseOne": [
+            "game-systems",
+            "narrative-systems",
+            "procedural-art",
+            "animation"
+          ]
+        },
+        "game-designer": {
+          "required": [
+            "game-systems",
+            "narrative-systems"
+          ],
+          "chooseOne": [
+            "software-architecture",
+            "rendering-engines",
+            "procedural-art",
+            "animation"
+          ]
+        },
+        "narrative-designer": {
+          "required": [
+            "game-systems",
+            "narrative-systems"
+          ],
+          "chooseOne": [
+            "software-architecture",
+            "rendering-engines",
+            "procedural-art",
+            "animation"
+          ]
+        },
+        "general-artist": {
+          "required": [
+            "procedural-art",
+            "animation"
+          ],
+          "chooseOne": [
+            "software-architecture",
+            "rendering-engines",
+            "game-systems",
+            "narrative-systems"
+          ]
+        },
+        "environmental-artist": {
+          "required": [
+            "procedural-art",
+            "animation"
+          ],
+          "chooseOne": [
+            "software-architecture",
+            "rendering-engines",
+            "game-systems",
+            "narrative-systems"
+          ]
+        }
+      }
+    },
+    "s4": {
+      "label": "Semester 4",
+      "year": 2,
+      "season": "spring",
+      "roleLevel": "specific",
+      "everyone": [
+        "core-skills-4",
+        "pbp-4",
+        "the-big-project"
+      ],
+      "tracks": {
+        "graphical-engineer": {
+          "required": [
+            "advanced-rendering",
+            "networking"
+          ],
+          "chooseOne": [
+            "mixed-reality-design",
+            "gamification",
+            "rigging",
+            "interactive-worlds"
+          ]
+        },
+        "gameplay-engineer": {
+          "required": [
+            "advanced-rendering",
+            "networking"
+          ],
+          "chooseOne": [
+            "mixed-reality-design",
+            "gamification",
+            "rigging",
+            "interactive-worlds"
+          ]
+        },
+        "game-designer": {
+          "required": [
+            "mixed-reality-design",
+            "gamification"
+          ],
+          "chooseOne": [
+            "advanced-rendering",
+            "networking",
+            "rigging",
+            "interactive-worlds"
+          ]
+        },
+        "narrative-designer": {
+          "required": [
+            "mixed-reality-design",
+            "gamification"
+          ],
+          "chooseOne": [
+            "advanced-rendering",
+            "networking",
+            "rigging",
+            "interactive-worlds"
+          ]
+        },
+        "general-artist": {
+          "required": [
+            "rigging",
+            "interactive-worlds"
+          ],
+          "chooseOne": [
+            "advanced-rendering",
+            "networking",
+            "mixed-reality-design",
+            "gamification"
+          ]
+        },
+        "environmental-artist": {
+          "required": [
+            "rigging",
+            "interactive-worlds"
+          ],
+          "chooseOne": [
+            "advanced-rendering",
+            "networking",
+            "mixed-reality-design",
+            "gamification"
+          ]
+        }
+      },
+      "electives": [
+        "unreal-engine",
+        "music-production-fundamentals"
+      ]
+    },
+    "y3": {
+      "label": "Semesters 5 and 6",
+      "year": 3,
+      "title": "Internship & minor",
+      "note": "Internship and minor, one semester each, in either order.",
+      "everyone": [
+        "internship-cmgt",
+        "minor"
+      ]
+    },
+    "y4": {
+      "label": "Semesters 7 and 8",
+      "year": 4,
+      "title": "Graduation year",
+      "note": "Project IMT&S and the Graduation Internship are graded separately; together they form your graduation.",
+      "everyone": [
+        "project-imts",
+        "graduation"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "id": "bachelor",
+      "label": "4-year bachelor",
+      "ec": 240,
+      "intro": "Four years, 240 EC. In year 1 you start as engineer, designer or artist. In year 2 you specialise in one of six roles. Year 3 is your internship and a minor, year 4 is your graduation year.",
+      "semesters": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "y3",
+        "y4"
+      ],
+      "electives": true
+    },
+    {
+      "id": "extension",
+      "label": "2-year Extension Programme",
+      "ec": 120,
+      "intro": "Two years, 120 EC: you join year 2 and specialise in one of six roles, then complete the graduation year (year 4).",
+      "semesters": [
+        "s3",
+        "s4",
+        "y4"
+      ],
+      "electives": true,
+      "disclaimer": {
+        "title": "Only for students who already hold a related degree",
+        "text": "Most students in the 2-year programme come from our partner institutions, such as",
+        "links": [
+          [
+            "ARC Academy",
+            "https://arc.academy/"
+          ],
+          [
+            "IDEA Academy",
+            "https://www.idea-academy.eu/"
+          ]
+        ],
+        "after": "and partner institutions in Indonesia, such as Telkom University and BINUS University."
+      }
+    },
+    {
+      "id": "exchange",
+      "label": "Exchange",
+      "intro": "Incoming exchange students join the regular CMGT curriculum for one or two semesters, or take one of our minors.",
+      "semesters": [
+        "s1",
+        "s3",
+        "s2",
+        "s4"
+      ],
+      "minors": [
+        "minor-cdt",
+        "minor-bsgd"
+      ],
+      "electives": false
+    }
+  ],
+  "exchange": {
+    "rules": [
+      "Choose one branch per semester. You cannot mix modules from different branches.",
+      "The yellow modules are for all roles. They run in separate weeks from the branch modules, so you cannot swap them for branch modules.",
+      "Plan for 30 EC per semester. If your home university needs fewer, you may skip one module, but we strongly advise you not to skip a project.",
+      "Staying two semesters? Stick to one branch for both, or you will miss the knowledge you need in the second semester."
+    ],
+    "terms": [
+      {
+        "label": "Fall semester",
+        "arrival": "Sunday 23 August 2026",
+        "introduction": "24 to 28 August 2026",
+        "start": "Monday 31 August 2026",
+        "end": "Friday 22 or 29 January 2027"
+      },
+      {
+        "label": "Spring semester",
+        "arrival": "1 February 2027",
+        "introduction": "Week of 1 February 2027",
+        "start": "Monday 1 or Tuesday 2 February 2027",
+        "end": "Friday 2 July 2027"
+      }
+    ],
+    "applyUrl": "https://www.saxion.edu/programmes/exchange-programme/creative-media-and-game-technologies",
+    "enrolAs": {
+      "cmgt": "Creative Media and Game Technologies",
+      "minor-cdt": "Creative Design & Technology",
+      "minor-bsgd": "Creative Media and Game Technologies",
+      "minor-hcc": "How to Create Killer Content"
+    }
+  },
+  "otherElectives": [
+    "unreal-engine",
+    "music-production-fundamentals"
+  ],
+  "courses": {
+    "art-fundamentals": {
+      "name": "Art fundamentals",
+      "code": "L.30610",
+      "testCode": "T.56298",
+      "saxionId": "10ccc4c5-dacd-11ee-811b-005056981b44",
+      "ec": 5,
+      "discipline": "art",
+      "kind": "module",
+      "summary": "Game artists make the assets that give a game its look, and they help the team understand visual ideas. This module teaches you to produce 3D art assets, the kind most modern games rely on, and to communicate ideas with art briefs and concept sheets. You go from visual research and a concept sheet to modelling in Maya, UV mapping, PBR texturing in Substance 3D Painter and lighting in Unity, and you end with a lit 3D diorama of a room, optimised to game industry standards.",
+      "tools": [
+        "Maya",
+        "Substance 3D Painter",
+        "Photoshop",
+        "PureRef",
+        "Unity"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Use common tools and techniques in Maya to create and edit 3D objects.",
+          "Unwrap 3D models efficiently with UV mapping, with minimal distortion and sensible seams and texel density.",
+          "Create PBR materials in Substance 3D Painter that make objects look appealing and believable.",
+          "Use lighting in Unity to create a specific mood or atmosphere.",
+          "Optimise 3D assets to game industry standards: polygon count, texture resolution, file formats and performance.",
+          "Use layers, masks and brushes in Photoshop to edit and enhance digital images.",
+          "Use visual research to gather references and turn them into concepts that communicate colour, style and message.",
+          "Apply colour harmonies and consistent palettes to evoke a specific mood."
+        ],
+        "assessment": "You hand in a 3D diorama of a room (about 3×3 to 6×6 metres) modelled in Maya, textured in Substance 3D Painter and lit in Unity URP, together with your inspiration collection, concept sheet, an 8K render and a Unity package. Two formative feedback moments come first: the modelled room in Maya, then the lit room in Unity. The rubric has five items: modelling (25%), UV mapping (25%), texturing (20%), lighting and colour (10%) and 2D art and visual research (20%). Every item must be at least sufficient, and the passing grade is 5.5.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "design-fundamentals": {
+      "name": "Design fundamentals",
+      "code": "L.30662",
+      "testCode": "T.56263",
+      "saxionId": "b9126375-dc6d-11ee-811b-005056981b44",
+      "ec": 5,
+      "discipline": "des",
+      "kind": "module",
+      "summary": "Beautiful art and bug-free code can still add up to a meaningless experience if the design is missing. In this module you learn the basic design skills CMGT builds on, and you learn to work iteratively, with prototyping and playtesting at the centre. Using a Unity template made with Yarn Spinner and existing assets, you design and build a short 3D narrative game with relevant goals and mechanics, an engaging story, clear and accessible UI, and well-edited audio.",
+      "tools": [
+        "Unity",
+        "Yarn Spinner",
+        "Photoshop",
+        "Ableton",
+        "FMOD"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Game design: understand and apply game design principles for a simple 3D game.",
+          "Narrative design: understand and apply storytelling principles for a simple 3D game.",
+          "UI/UX design: understand and apply user interface design principles for a simple 3D game.",
+          "Audio design: understand and apply audio basics for a simple 3D game."
+        ],
+        "assessment": "You hand in a narrated video of at most 12.5 minutes that shows a playthrough of your game (4 to 5 minutes of play, on a terrain of at most 200 by 200) and a breakdown of your Unity project, plus two individual feedback evaluations and a final playtest report. Two playtests in class, a grey box and a prototype of the main game flow, give you formative feedback and are mandatory. Eight criteria are each worth up to 3 points; the total (up to 24) is converted to a grade from 1 to 10.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "programming-fundamentals": {
+      "name": "Programming fundamentals",
+      "code": "L.30599",
+      "testCode": "T.56262",
+      "saxionId": "7d2418b9-da3a-11ee-811b-005056981b44",
+      "ec": 5,
+      "discipline": "eng",
+      "kind": "module",
+      "summary": "Built on Unity Fundamentals and taught in the same bootcamp format, this module covers the programming side of Unity. You learn the basics of C# (variables, control structures, methods and classes), Unity's component-based way of programming, and the vector maths and physics behind movement, collisions and interactions. You design and build a simple 3D game of your own and write all the scripts that make it work.",
+      "tools": [
+        "Unity",
+        "C#",
+        "Visual Studio"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Game creation: combine programming, Unity components, maths and physics into a complete, playable game.",
+          "Programming fundamentals: use basic C# skills, including variables, control structures, methods and classes.",
+          "Unity component programming: use Unity's component-based model to create and connect interactive GameObjects.",
+          "Vector maths and physics: use vector maths and Unity's physics system for movement, collisions and interactions."
+        ],
+        "assessment": "You hand in your own 3D game, made in Unity, which must run as a standalone build. It is graded on four equally weighted criteria that match the learning goals, each worth 2.5 points. A game that copies a bootcamp project, or code copied from a tutorial without adaptation, is insufficient. You need a laptop that can run Unity; experience with other engines helps but is not required.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "unity-fundamentals": {
+      "name": "Unity fundamentals",
+      "code": "L.30611",
+      "testCode": "T.56299",
+      "saxionId": "978e4c32-dacd-11ee-811b-005056981b44",
+      "ec": 5,
+      "discipline": "all",
+      "kind": "bootcamp",
+      "summary": "Every CMGT student starts here. In a hands-on bootcamp you learn to find your way around Unity, one of the leading game engines and the core engine of year 1. You organise projects and scenes, work with prefabs and external assets, sculpt a terrain, set up colliders and physics, and add keyframed animation, a user interface, particles, 2D and 3D audio and lighting. You end with your own third-person walking simulator with simple goals, such as collecting items or solving puzzles.",
+      "tools": [
+        "Unity"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Organise project assets and folders with consistent, professional naming conventions.",
+          "Structure scenes hierarchically, with logical grouping and clear object names.",
+          "Build reusable, modular GameObjects with prefabs.",
+          "Select and integrate external assets that fit together visually and functionally.",
+          "Create a playable terrain with Unity's built-in terrain tools.",
+          "Apply colliders and physics correctly to support realistic interactions.",
+          "Create a fully playable experience with meaningful player interactions and goals.",
+          "Create basic keyframed animations that bring game elements to life.",
+          "Build a functional, responsive user interface with Unity's UI tools.",
+          "Use particle systems for feedback and visual interest.",
+          "Implement 2D and 3D audio for ambience and player feedback.",
+          "Set up basic environmental lighting."
+        ],
+        "assessment": "You hand in a playable third-person walking simulator made in Unity. It is graded on ten criteria of one point each: project and scene structure, prefabs, assets, terrain, colliders, interactivity, animation, UI and HUD, visual and sound effects, and lighting. A criterion is sufficient when all of its basic requirements are met; good and excellent scores need some or all of the extra criteria.",
+        "studentWork": []
+      },
+      "note": "Bootcamp course, mandatory for every student in semester 1.",
+      "format": "Bootcamp"
+    },
+    "core-skills-1": {
+      "name": "Core skills 1",
+      "code": "L.30612",
+      "testCode": "T.56300",
+      "saxionId": "fd293188-dacd-11ee-811b-005056981b44",
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "professional",
+      "summary": "Core Skills helps you make the step from secondary school to studying at university level, with good study habits and without too much stress. In semester 1 you work on four professional competences: learning and reflecting, communication, research and analysis, and project-based working. Workshops cover time management and planning, monitoring and documenting your work, evaluation and reflection, project management, conflict management, debating, and running a meeting. During the three-week group project a core skills coach follows your team.",
+      "tools": [],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Learn and reflect: set goals, monitor, evaluate and reflect on your development, and act when needed.",
+          "Communication: communicate professionally with peers and other professionals, verbally, in writing and visually.",
+          "Research and analysis: use basic research methods and information literacy, with a critical, proactive attitude.",
+          "Project-based working: contribute to a positive team, with good time management, clear communication and a solution-oriented mindset."
+        ],
+        "assessment": "You keep a Learning Portfolio (one PDF) with the workshop assignments from weeks 4–6 and 10–12, your group project reflection and three self-assessments. Formative assessments after each block of individual project weeks tell you where you stand. After the group project your teachers give the final assessment per competence.",
+        "studentWork": []
+      }
+    },
+    "pbp-1": {
+      "name": "Personal Branding & Portfolio 1",
+      "code": "L.30613",
+      "testCode": "T.56308",
+      "saxionId": "998fa482-dace-11ee-811b-005056981b44",
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "professional",
+      "summary": "Your first look at the creative industry and your place in it. You research job platforms, vacancies and professional portfolios to see what junior, medior and senior roles ask for, and you reflect on your strengths, challenges and long-term goals. You learn from internship presentations by senior students and from an interview with one of them, and you set up your own online portfolio.",
+      "tools": [],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Research and analyse job platforms, postings and professional portfolios, and tell junior, medior and senior levels apart.",
+          "Reflect on your strengths, challenges and long-term goals, and plan the skills and learning you need for your career.",
+          "Summarise and evaluate insights from internship presentations and senior student interviews, and apply them to your own studies.",
+          "Design and build an online portfolio that shows your skills, process and professional identity."
+        ],
+        "assessment": "You hand in a Learning Log (one PDF or .docx) with the homework of five workshops. Each part is graded with the rubric: orientation on the creative industry (20%), goal setting (20%), your online presence (30%), visiting internship midterm presentations (15%) and learning from senior students (15%). You pass with a total score of 5.5 or higher.",
+        "studentWork": []
+      }
+    },
+    "project-frontiers": {
+      "name": "Project Frontiers",
+      "code": "L.30614",
+      "testCode": "T.56357",
+      "saxionId": "2c3a1d47-dad1-11ee-811b-005056981b44",
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "project",
+      "summary": "Your first group project. In a team of four to six students you make a simple 3D single-player game in Unity that can be played from main menu to final scene in 3 to 5 minutes, with keyboard and mouse. The main content is your own: 2D and 3D art, music and sound, code and text. Free external assets are allowed for secondary content when your teachers approve them and you credit them. Over three full-time weeks you show your progress in weekly sprint reviews, guided by two content teachers and a core skills teacher.",
+      "tools": [
+        "Unity"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "In a group, apply technical knowledge to implement the key working features of a game or application.",
+          "In a group, apply design and interaction skills to implement key, clear interactions with appropriate feedback.",
+          "In a group, apply audiovisual skills to create appropriate, consistent content.",
+          "Plan and work together in a group to produce a game or application.",
+          "In a group, prototype and playtest to improve quality and learn from player feedback.",
+          "In a group, produce an engaging, consistent simple game with a basic gameplay loop and a short narrative."
+        ],
+        "assessment": "At each sprint review you present your planning for the next week and a team self-evaluation with the rubric. In the final presentation you show the playable build and your final self-evaluation. The team is graded together on technical, interaction and content quality, planning and teamwork, prototyping and testing, and the game itself; a grade of 5.5 or higher passes. Teams can give yellow, red and green cards that lower or raise an individual grade, and anyone below 5.5 does a redo with specific tasks. You should have passed Unity Fundamentals and two of the other three fundamentals modules.",
+        "studentWork": []
+      }
+    },
+    "environmental-art": {
+      "name": "Environmental Art",
+      "code": "L.31064",
+      "testCode": "T.56341",
+      "saxionId": "c78645f3-eda0-11ee-a4ae-0050561f03f5",
+      "ec": 5,
+      "discipline": "art",
+      "kind": "module",
+      "summary": "An introduction to the work of an environment artist in the games industry. You work as if you were in an outsource studio: you receive a brief and deliver the way outsource studios do, and your teachers act as creative directors and outsource managers. You design and build the interior and exterior of a building in a Viking village, where the Vikings happen to be frog people. Along the way you learn pre-production and greyboxing, modular kits, modelling, LODs, PBR texturing, trim sheets, optimisation, lighting and post-processing.",
+      "tools": [
+        "Maya",
+        "Blender",
+        "Substance 3D Painter",
+        "Unity"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Plan an environment from a brief, with references, a blockout and a clear translation of intent into the final work.",
+          "Design and apply a modular asset kit that supports reuse, variation and scalable construction.",
+          "Model with clear form, proportion and design choices that support readability and identity.",
+          "Optimise geometry for real-time use, including LODs and smooth transitions.",
+          "Create believable, well-scaled PBR materials.",
+          "Work efficiently with textures, using trims, atlases, reuse and resolution management.",
+          "Present the environment with lighting, composition and context that communicate mood, scale and story."
+        ],
+        "assessment": "Seven criteria add up to 100 points: pre-production (10), modular kit (20), modelling (20), optimisation (10), materials (20), texture workflow (10) and presentation (10). The score divided by 10 is your grade. Every criterion must be at least sufficient; an insufficient criterion cannot be compensated and sets the grade to a 5.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "sculpting": {
+      "name": "Sculpting",
+      "code": "L.31063",
+      "testCode": "T.56339",
+      "saxionId": "574b3192-eda0-11ee-a4ae-0050561f03f5",
+      "ec": 5,
+      "discipline": "art",
+      "kind": "module",
+      "summary": "Design and create your own stylised 3D game character. Digital sculpting in ZBrush, the industry standard, is different from box modelling: it takes time and practice, but it lets you turn almost any creative idea into a 3D asset. You go through the full pipeline: reference research, character design and storytelling, sculpting the anatomy, retopology in Maya, baking texture maps in Substance Painter, and bringing the finished character into Maya and Unity. A drawing tablet is highly recommended.",
+      "tools": [
+        "ZBrush",
+        "Maya",
+        "Substance 3D Painter",
+        "PureRef",
+        "Unity"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Research the anatomy, art style, topology and story of your own character idea, and collect references.",
+          "Design a character that tells its story through the way it looks, in sketches and basic concept art.",
+          "Sculpt an anatomically correct (stylised) humanoid character in ZBrush.",
+          "Retopologise the high-poly sculpt into a game-ready 3D model.",
+          "Bake texture maps from the high-poly sculpt in Substance Painter.",
+          "Apply the texture maps to the character in Maya and Unity."
+        ],
+        "assessment": "You hand in the high-poly sculpt, the retopologised low-poly character, baked 2K texture maps with industry naming, a Maya scene, a Unity package and a video of the lit character, a PureRef file that shows your process, and a document with feedback and self-evaluation. The criteria are research (10%), design and storytelling (10%), anatomy and sculpting (30%), retopology (30%), UV mapping and baking (10%) and the final output in Unity (10%). You need 60 of 100 points, and every criterion must be at least sufficient. AI-generated content and premade assets are not allowed.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "game-design": {
+      "name": "Game Design",
+      "code": "L.31061",
+      "testCode": "T.56311",
+      "saxionId": "a7525e4d-ed9f-11ee-a4ae-0050561f03f5",
+      "ec": 5,
+      "discipline": "des",
+      "kind": "module",
+      "summary": "A series of game design bootcamps. Each one introduces a topic from game design theory, followed by a game jam where you build a prototype alone or in a team, and a playtest where you play and discuss each other's games. You learn what makes gameplay feel fair and engaging, what matters in a prototype, how to design for different types of player interaction, and how to set up playtests and use what they tell you. The module builds on Design Fundamentals.",
+      "tools": [
+        "Unity",
+        "Miro",
+        "Paper prototyping"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Apply concepts from game design theory and test them in experiments and prototypes.",
+          "Make prototypes that focus clearly on a design goal, using a range of prototyping methods.",
+          "Set up playtests that measure whether a design goal was reached, and use the results to improve the design.",
+          "Balance challenges around the core mechanics, using principles from flow theory.",
+          "Design games that evoke a specific emotion or player experience.",
+          "Design, build and test gameplay for different types of player interaction, including multiplayer."
+        ],
+        "assessment": "You hand in a portfolio of at least six games or prototypes, shown in six videos: one per learning outcome, in which you show the game, explain how it is played and how it proves that outcome. You choose which projects to include. Feedback moments with your lab teacher are organised in weeks 5–7 and 8–10. Six criteria are each worth up to 3 points.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "interactive-storytelling": {
+      "name": "Interactive Storytelling",
+      "code": "L.31062",
+      "testCode": "T.56312",
+      "saxionId": "18c52f60-eda0-11ee-a4ae-0050561f03f5",
+      "ec": 5,
+      "discipline": "des",
+      "kind": "module",
+      "summary": "Create an immersive branching story. In bootcamps on storytelling, dialogue writing, voice and soundscape recording, adaptive audio, non-linear level design and dynamic UI, you work on group exercises and on your own story, with project weeks in between to focus on it. You end with a complete interactive story in a narrative tool such as Arcweave or Twine, and one scene of that story built in Unity, with your own story, dialogue, voice-over and key audio. The module builds on Design Fundamentals.",
+      "tools": [
+        "Arcweave",
+        "Twine",
+        "Yarn Spinner",
+        "Unity",
+        "Ableton",
+        "FMOD"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Create a branching story with meaningful choices.",
+          "Write dialogue that fits the characters and moves the story forward.",
+          "Design non-linear levels that guide the player with environmental cues.",
+          "Design and implement a dynamic user interface.",
+          "Record and implement voice recordings.",
+          "Record and implement soundscapes, including adaptive audio."
+        ],
+        "assessment": "You hand in a short branching story (5 to 7 minutes of play, at least two branches and two outcomes) and a non-linear Unity level for one objective in that story, with localised voice-over (English graded, a second language not graded), interactive UI and self-recorded, adaptive audio. Both are playtested at least four times, and you add a video that shows how you meet the requirements. Existing visual assets and scripts are allowed; the story, dialogue and key audio must be your own. Six criteria are each worth up to 3 points.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "algorithms": {
+      "name": "Algorithms",
+      "code": "L.31059",
+      "testCode": "T.56309",
+      "saxionId": "9bdd6f18-ed9e-11ee-a4ae-0050561f03f5",
+      "ec": 5,
+      "discipline": "eng",
+      "kind": "module",
+      "summary": "Your imaginary client has the next big idea: a roguelike dungeon crawler with procedurally generated levels and pathfinding. In this module you learn what algorithms are, which data structures are commonly used to implement them, and practical tools to analyse, develop and test them. You implement and apply common list, dictionary and graph algorithms, learn to recognise them in other software, and become a better problem solver. The course is taught in Unity, but what you learn applies to any programming language.",
+      "tools": [
+        "Unity",
+        "C#"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Describe algorithms with flowcharts and pseudocode.",
+          "Use or create the right data structure to implement a given algorithm.",
+          "Implement list, dictionary and graph algorithms, iteratively and recursively.",
+          "Test and debug an algorithm.",
+          "Explain algorithmic complexity."
+        ],
+        "assessment": "Five criteria count 10 points each, 50 in total: describing algorithms in flowcharts and pseudocode, choosing data structures, testing and debugging (step by step, with visual debugging and the debugger), overall code quality, and explaining algorithmic complexity (O notation and performance bottlenecks). You need at least 31 points for a sufficient result. You are expected to know the C# and Unity basics from the year 1 fundamentals modules.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "shader-programming": {
+      "name": "Shader programming",
+      "code": "L.31060",
+      "testCode": "T.56310",
+      "saxionId": "5f7574cb-ed9f-11ee-a4ae-0050561f03f5",
+      "ec": 5,
+      "discipline": "eng",
+      "kind": "module",
+      "summary": "Learn how the real-time rendering pipeline works, the technology behind practically every game, and write your own vertex and fragment shaders in HLSL for Unity's Universal Render Pipeline. A large part of the module is the maths behind 3D graphics: vectors, dot and cross products, matrices, rotations and coordinate spaces. You also apply that maths to procedural meshes and textures and custom movement. The module prepares you for the C++ and OpenGL rendering modules in year 2.",
+      "tools": [
+        "Unity",
+        "HLSL",
+        "Shader Graph",
+        "C#"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Manipulate 2D textures and colour data.",
+          "Create rotations in 2D and 3D.",
+          "Apply the dot and cross product in 3D rendering (lighting), mesh generation (normals and UVs) and game scripting (movement, AI).",
+          "Understand the structure of 3D meshes.",
+          "Create vertex and fragment shaders in Unity URP (HLSL).",
+          "Understand coordinate spaces and transform between them with (homogeneous) matrices and vector bases.",
+          "Apply shaders, materials and procedural content with an eye for aesthetics."
+        ],
+        "assessment": "You upload a Unity URP project (at most 250 MB) with one or two scenes that showcase your own shaders and procedural content, plus a video of up to 3 minutes. In an oral assessment on site you show and explain the project, and you must be able to explain every line of your code. Five criteria count 20 points each; your grade is the total divided by 10, so 55 points is a pass. If the preconditions are not met, the grade is a 1. Free external models, textures and sounds are allowed if their licence permits.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "core-skills-2": {
+      "name": "Core skills 2",
+      "code": "L.31065",
+      "testCode": "T.56342",
+      "saxionId": "1352b928-eda1-11ee-a4ae-0050561f03f5",
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "professional",
+      "summary": "Builds on Core Skills 1 with more in-depth methods and theories. The first workshop series is about working in multidisciplinary teams: a post-mortem of your first group project, team communication, conflict management, intercultural communication, ethical responsibility and cooperation. The second series is a three-week research challenge in which you practise analytical thinking, fact-checking, lateral and divergent thinking, and decision-making. You end with personal strategies for better teamwork and a more structured approach to problem solving.",
+      "tools": [],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Learn and reflect: set goals for your own growth in multidisciplinary teamwork, based on past experience.",
+          "Communication: understand the impact of your communication on group dynamics, using models of conflict management, cultural dimensions and communication styles.",
+          "Responsibility: understand how ethical frameworks influence decisions, in individual and team settings.",
+          "Research and analysis: evaluate sources, explore problems from several perspectives and choose solutions with decision-making frameworks.",
+          "Project-based working: contribute reliably to the team's plan, deadlines and quality."
+        ],
+        "assessment": "You document the workshop assignments in a Learning Portfolio (PDF). Evaluation assessments after each workshop series give you feedback. At the end of the semester you hand in an overview with the evaluation forms, a short reflection and a self-assessment, and your teacher gives the final grade per competence: communication (18 points), learn and reflect (12), responsibility (5), research and analysis (35) and project-based working (30).",
+        "studentWork": []
+      }
+    },
+    "pbp-2": {
+      "name": "Personal Branding & Portfolio 2",
+      "code": "L.31066",
+      "testCode": "T.56343",
+      "saxionId": "6289ce9a-eda1-11ee-a4ae-0050561f03f5",
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "professional",
+      "summary": "This module makes the creative industry tangible. You contact a creative company yourself, such as a game studio, design agency or digital production company, and arrange a visit, alone or with a small group of fellow students. There you see the work environment and talk with professionals about their daily work, careers and what they wish they had known as students. Afterwards you record a reflective podcast of at most five minutes about what you saw, what you learned and how it shapes your plans.",
+      "tools": [],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Explain how creative companies work in practice: roles, work environments and expectations, based on what you observed.",
+          "Contact a creative company yourself and arrange a visit in a professional, respectful way.",
+          "Plan, organise and carry out the visit, alone or in a small self-organised group.",
+          "Compare your assumptions about the creative industry with what you saw and heard during the visit.",
+          "Reflect on how stepping outside your comfort zone affected your confidence and professional attitude.",
+          "Evaluate how the visit influences your study choices and career direction."
+        ],
+        "assessment": "You hand in the podcast as an MP3 of at most five minutes, with a photo as evidence of your visit. It is graded on five criteria: industry exploration (20%), professional initiative and organisation (20%), professional communication (20%), reflection on your development (25%) and professional conduct (15%). You pass with a total score of 5.5 or higher.",
+        "studentWork": []
+      }
+    },
+    "project-new-horizons": {
+      "name": "Project New Horizons",
+      "code": "L.31067",
+      "testCode": "T.56344",
+      "saxionId": "a35a851c-eda1-11ee-a4ae-0050561f03f5",
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "project",
+      "summary": "Your second group project. In a team of four to six students you make a mobile game in Unity that can be played from main menu to final scene in 3 to 5 minutes, with touch controls. The game has to run as a web build on a phone, for example via itch.io, so optimisation matters; extra builds such as an Android APK can earn a higher grade. You make your own art, audio and code; free external assets are allowed for secondary content when your teachers approve them and you credit them. Over three full-time weeks you present your progress in weekly sprint reviews, guided by two content teachers and a core skills teacher.",
+      "tools": [
+        "Unity",
+        "itch.io"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "In a group, apply technical knowledge to implement the key working features of a game or application.",
+          "In a group, apply design and interaction skills to implement key, clear interactions with appropriate feedback.",
+          "In a group, apply audiovisual skills to create appropriate, consistent content.",
+          "Plan and work together in a group to produce a game or application.",
+          "In a group, prototype and playtest to improve quality and learn from player feedback.",
+          "In a group, produce a simple mobile game that takes the technical limitations of the platform into account."
+        ],
+        "assessment": "The team is graded together, on technical, interaction and content quality, planning and teamwork, prototyping and testing, and the mobile game itself. The self-evaluations you show in every sprint review count too. A grade of 5.5 or higher passes. Teams can give yellow, red and green cards, which can lower or raise an individual grade; anyone below 5.5 does a redo with specific tasks.",
+        "studentWork": []
+      }
+    },
+    "procedural-art": {
+      "name": "Procedural Art",
+      "code": "L.32113",
+      "testCode": "T.57987",
+      "saxionId": "b064f4bb-0b0a-11f0-967e-0050561f03f5",
+      "ec": 5,
+      "discipline": "art",
+      "kind": "module",
+      "summary": "Procedural workflows are now standard in game engines and in film VFX. In this module you learn to make node-based PBR materials in Substance 3D Designer that you can adjust and reuse, a skill that helps technical artists, environment artists and anyone who wants more versatile workflows. You build a floating, circular diorama in Unity HDRP that shows at least four of your own substance materials on an architectural structure and blended ground surfaces.",
+      "tools": [
+        "Substance 3D Designer",
+        "Unity HDRP",
+        "PureRef",
+        "Photoshop"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Analyse references and make visual aids for art direction and material creation, such as mood boards and mock-ups.",
+          "Keep node graphs clean and efficient, with performance in mind.",
+          "Apply non-destructive principles so materials stay adaptable and reusable.",
+          "Deliver visually convincing materials that match a chosen art style in Unity.",
+          "Integrate and present the materials in Unity with tonal and artistic coherence."
+        ],
+        "assessment": "You hand in a Unity package with the diorama (15 to 25 metres across), at least four of your own substances in SBS format with at least five exposed parameters each, an 8K beauty render of one material, your references and concept sheet, and a list of sources. Five criteria count 20% each: reference analysis, graph efficiency, reusability, material quality and art style, and presentation in Unity. Every item must be at least sufficient; the passing grade is 5.5.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "animation": {
+      "name": "Animation",
+      "code": "L.32114",
+      "testCode": "T.57990",
+      "saxionId": "83c189d1-0b0b-11f0-967e-0050561f03f5",
+      "ec": 5,
+      "discipline": "art",
+      "kind": "module",
+      "summary": "Learn to create 3D character animation in Autodesk Maya, using the Graph Editor to refine timing, spacing and movement through keyframes and motion curves. You learn the animation principles, body mechanics and weight shifts, and how to give a character personality through movement. You record your own video references to find the key poses, and you build a coherent set of looping animations for one character, implemented in Unity.",
+      "tools": [
+        "Maya",
+        "PureRef",
+        "Unity"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Apply body mechanics (balance, weight transfer, momentum and force) for physically convincing movement.",
+          "Use Maya's Graph Editor to control keyframes, timing, spacing, interpolation and motion curves.",
+          "Select or record reference material, analyse it for key poses, and translate it into clear poses.",
+          "Apply animation principles for polished animation with controlled arcs, transitions and overlapping action.",
+          "Translate a character concept into animation through posing, timing, rhythm and movement style.",
+          "Create seamless loops that keep a coherent character across different actions.",
+          "Implement animation in Unity."
+        ],
+        "assessment": "Using the rig provided by your teachers and your own character concept, you hand in at least four animation cycles (walk, jump, attack and idle) in Maya, a 20 to 40 second Unity render in 2K, your reference videos and a PureRef file that shows how you analysed them. The criteria are body mechanics (20%), timing and spacing (15%), reference and posing (15%), animation principles and polish (20%), characterisation (20%) and looping and consistency (10%). Every item must be at least sufficient; the passing grade is 5.5. AI-generated references are not allowed.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "game-systems": {
+      "name": "Game Systems",
+      "code": "L.32108",
+      "testCode": "T.57982",
+      "saxionId": "2dae40dd-0b02-11f0-967e-0050561f03f5",
+      "ec": 5,
+      "discipline": "des",
+      "kind": "module",
+      "summary": "Learn to think in systems: resources, rules and states, and how simple parts combine into complex and sometimes unplanned behaviour. You balance game economies with Machinations and spreadsheets, and build technical prototypes in Unity with state machines and Unity Events. The module has three assignments: a virtual pet with a personality of its own, a progression game, and a sandbox game that invites players to experiment and create.",
+      "tools": [
+        "Unity",
+        "Machinations",
+        "Excel"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Understand and apply the principles of game economies: resources, drains, sources, converters and traders.",
+          "Plan economies with Machinations and spreadsheets.",
+          "Understand the principles of progression systems.",
+          "Create complex game systems.",
+          "Create basic game prototypes and test them."
+        ],
+        "assessment": "You hand in the three assignments, alone or in a pair. Four criteria are each worth up to 3 points: the virtual pet, the progression game, the sandbox design and the sandbox implementation. Each needs a working, playtested result; good and excellent scores need extra criteria, such as a pet that develops emotionally or a progression balanced with data from playthroughs.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "narrative-systems": {
+      "name": "Narrative Systems",
+      "code": "L.32112",
+      "testCode": "T.57983",
+      "saxionId": "db6361f3-0b09-11f0-967e-0050561f03f5",
+      "ec": 5,
+      "discipline": "des",
+      "kind": "module",
+      "summary": "Learn to create cutscenes and cinematic gameplay. In bootcamps on cinematics, Cinemachine, Timeline and environmental storytelling you get hands-on demonstrations and challenges, with project weeks in between to work on your own scene. You end with a 2 to 3 minute cinematic scene in Unity that blends gameplay and cutscenes, based on your own visual research. The module builds on Interactive Storytelling.",
+      "tools": [
+        "Unity",
+        "Timeline",
+        "Cinemachine"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Cinematic storytelling: use composition, camera movement and timing to communicate story and emotion.",
+          "Cinematic implementation: use Unity Timeline and Cinemachine to sequence cameras and animations in a coherent cutscene.",
+          "Visual research: collect and analyse references to inform the tone, framing and pacing of a cutscene.",
+          "Scene layout: create a believable, functional 3D scene that supports the tone and focus of the cutscene.",
+          "Polishing: improve the cutscene with a chosen effect (lighting, post-processing, sound or VFX)."
+        ],
+        "assessment": "You hand in a video of at most 12.5 minutes with a playthrough and a breakdown of your Unity project, a self-assessment and a visual research document. The scene has 2 to 3 minutes of mixed gameplay and cutscenes, animated characters, several moving cameras and environmental storytelling, and it is playtested. Existing assets are allowed if you credit them. Two formative playtests (alpha and beta) are mandatory. Five criteria are each worth up to 3 points.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "software-architecture": {
+      "name": "Software Architecture",
+      "code": "L.32106",
+      "testCode": "T.57979",
+      "saxionId": "e8b903db-0b00-11f0-967e-0050561f03f5",
+      "ec": 5,
+      "discipline": "eng",
+      "kind": "module",
+      "summary": "Making code work is only part of programming. In real projects code also has to be flexible, reusable, readable and robust, and that is where software architecture comes in. You learn to visualise code structure with UML, use design patterns such as service locator, command, class-based state machines and strategy in an event-based project, write unit tests, and review code with your peers. You build a dungeon crawler in Unity that meets a set of architecture requirements.",
+      "tools": [
+        "Unity",
+        "C#",
+        "UML",
+        "Unity Test Framework"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Use UML to communicate the structure of a software system.",
+          "Apply object-oriented guidelines and design principles for industry-standard code quality and structure.",
+          "Select, adapt and apply design patterns to solve architecture and maintainability problems.",
+          "Design and implement unit tests that check the correctness, reliability and modularity of components."
+        ],
+        "assessment": "You hand in a Unity dungeon crawler, UML class diagrams and, optionally, a code review report, and you answer questions about them in the assessment. The criteria are UML (20%), code quality and structure (20%), design patterns (40%) and unit tests (20%). Every criterion must be at least sufficient; the passing grade is 5.5. Using generative AI to write code for the design patterns means an immediate fail.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "rendering-engines": {
+      "name": "Rendering Engines",
+      "code": "L.32107",
+      "testCode": "T.57981",
+      "saxionId": "7d5d8893-0b01-11f0-967e-0050561f03f5",
+      "ec": 5,
+      "discipline": "eng",
+      "kind": "module",
+      "summary": "Build your own simple 3D rendering engine from the ground up in C++ and OpenGL, and learn how the graphics pipeline works under the hood. You start with C++ fundamentals and memory management, then work through OpenGL setup, 3D transformations and a camera, the ambient-diffuse-specular lighting model, textures and normal mapping, and post-processing with framebuffers. Later bootcamps touch on geometry shaders, terrain generation and Lua scripting. The module prepares you for roles in game development, simulation and graphics programming.",
+      "tools": [
+        "C++",
+        "OpenGL",
+        "GLSL",
+        "CLion",
+        "Dear ImGui"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Write structured C++ code, using pointers, references and memory management, for a 3D rendering engine in OpenGL.",
+          "Render 3D objects with vertex and fragment shaders in GLSL.",
+          "Use textures in shaders for colours, patterns and normals.",
+          "Implement the ambient-diffuse-specular (ADS) lighting model.",
+          "Implement post-processing effects with framebuffers.",
+          "Use transformation matrices and vector maths to place and control objects and the camera in 3D."
+        ],
+        "assessment": "You hand in your engine as a .zip with all source code and assets. It needs at least two scenes you can switch between at runtime, ADS lighting with attenuation, at least two post-processing effects (one as complex as edge detection), textures, a movable camera and a basic user interface, and it must run without major bugs. Five criteria count 2 points each: C++ programming, shaders and textures, lighting and vector maths, framebuffers, and the engine as a whole.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "core-skills-3": {
+      "name": "Core skills 3",
+      "code": "L.32115",
+      "testCode": "T.57992",
+      "saxionId": "27cdd851-0b0c-11f0-967e-0050561f03f5",
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "professional",
+      "summary": "Builds on the first year with more in-depth methods for professional work. In the first workshop series, Pitch & Present, you learn to adapt your message to different audiences with storytelling, persuasion and presentation techniques. The second series is about business thinking: what it takes to publish a digital product on platforms such as Steam or itch.io, including a financial and platform plan, a value proposition and market research, and the buyer journey and networking. You apply both in Project Kickstart.",
+      "tools": [],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Communication: adapt tone, style and content to your audience, using visual design, rhetoric and storytelling.",
+          "Learn and reflect: reflect on your presentations, collaboration and learning, and set goals with peer feedback.",
+          "Research and analysis: use relevant sources, compare perspectives and support conclusions with evidence.",
+          "Entrepreneurial skills: make a financial and publishing plan, identify target groups and competitors, and position your product.",
+          "Project-based working: contribute actively to the team and act on feedback."
+        ],
+        "assessment": "You keep a Learning Portfolio (PDF) with the assignments from weeks 1–3 and 7–9, your group project reflection and three self-assessments. Your teachers give the final assessment per competence: communication (15 points), learn and reflect (10), research and analysis (25), entrepreneurial skills (40) and project-based working (10).",
+        "studentWork": []
+      }
+    },
+    "pbp-3": {
+      "name": "Personal branding & Portfolio 3",
+      "code": "L.32116",
+      "testCode": "T.57995",
+      "saxionId": "80b87259-0b0c-11f0-967e-0050561f03f5",
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "professional",
+      "summary": "Prepare for your internship. You turn your ambitions into clear internship learning objectives and activities that create value for you and for a company, and you research companies to build a focused list of where to apply. You write a tailored CV and cover letter, assemble your portfolio, and practise job interviews, both as interviewer and as candidate, ending with a mock interview with an industry professional.",
+      "tools": [],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Formulate clear, measurable internship learning objectives that fit your ambitions and the CMGT competences.",
+          "Plan learning activities that support both your development and the company's goals.",
+          "Research and evaluate internship companies that match your goals and competences.",
+          "Create tailored application materials: portfolio, CV and cover letter.",
+          "Show professional communication and interview skills in a mock job interview.",
+          "Reflect on your performance as interviewer and as candidate."
+        ],
+        "assessment": "You hand in a Learning Log (one PDF or .docx) with the homework of six workshops. The rubric covers your internship learning objectives, company selection, portfolio, CV and cover letter, your reflections as interviewer and candidate, and the mock interview with an industry professional.",
+        "studentWork": []
+      }
+    },
+    "project-kickstart": {
+      "name": "Project Kickstart",
+      "code": "L.32117",
+      "testCode": "T.57996",
+      "saxionId": "1d0a9b21-0b0d-11f0-967e-0050561f03f5",
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "project",
+      "summary": "Your team acts as entrepreneurs looking for funding for an interactive digital product. In three full-time weeks you build a prototype, or vertical slice, that shows the final style and quality, and you analyse whether the product can grow into a profitable company: target group, competitors, costs and revenue, and a marketing strategy. The focus is on a realistic, promising idea that could be ready for market within a year, presented in a way that sells. The strongest teams pitch to industry professionals in a Dragons' Den.",
+      "tools": [
+        "Unity"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Apply and extend your technical skills creatively in an integrated, multidisciplinary team.",
+          "Create a basic business plan.",
+          "Use tools and techniques to plan a team project.",
+          "Create a convincing pitch that connects with investors' motives.",
+          "Design and evaluate an interactive product prototype in iterations."
+        ],
+        "assessment": "You hand in the prototype (build and source files), a walkthrough video, one or more promotional products, a justification of the product's marketability and a 5-minute pitch, plus final presentation slides with a self-evaluation. The team is graded on functionality, user interaction and content and art (10 points each), planning and teamwork and prototyping and testing (15 each), and business and marketing and communication (20 each). Guided work twice a week and a weekly show-and-check are mandatory.",
+        "studentWork": []
+      }
+    },
+    "interactive-worlds": {
+      "name": "Interactive Worlds",
+      "code": "L.32359",
+      "testCode": "T.58191",
+      "saxionId": "22300c79-348e-11f0-b750-0050561f03f5",
+      "ec": 5,
+      "discipline": "art",
+      "kind": "module",
+      "summary": "Building on Art Fundamentals, Environmental Art and Procedural Art, you independently create an engaging, interactive environment seen from a first-person perspective. It centres on a hero building you model yourself, such as a lighthouse, ruined chapel or research outpost, with an arrival path that reveals it, a hero interaction you script, and weather, effects and animation that bring the world to life. Bootcamps cover scene architecture, reveals, lighting for mood and navigation, environmental motion, storytelling details, polish and testing.",
+      "tools": [
+        "Maya",
+        "Unity"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Establish a clear worldbuilding concept and art direction that communicates story and stays visually consistent.",
+          "Use environmental animation, staging and interaction to make the world feel responsive and immersive.",
+          "Use lighting and atmospheric effects for mood, visual appeal and player guidance.",
+          "Design and integrate a hero building with strong shape language, controlled detail and set dressing.",
+          "Present the final scene and your process professionally, with reflection on your workflow."
+        ],
+        "assessment": "You hand in a Unity package with the full scene, a walkthrough video of at most 10 minutes, and a concept and reflection document with your references, grey box, systems and credits. The hero building and hero interaction must be your own; pre-built environments and downloaded animation or scripting systems are not allowed. Five criteria count 20 points each.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "rigging": {
+      "name": "Rigging",
+      "code": "L.32357",
+      "testCode": "T.58189",
+      "saxionId": "641c56e5-348c-11f0-b750-0050561f03f5",
+      "ec": 5,
+      "discipline": "art",
+      "kind": "module",
+      "summary": "Rigging gives animators the controls they need to move a 3D model. In this technical art module you rig a character in Maya: you build a skeleton of joints with correct orientation, set up forward and inverse kinematics, create clean animation controls with proper naming, and skin the mesh so it deforms well, before testing the rig in Unity.",
+      "tools": [
+        "Maya",
+        "Unity"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Create a skeleton for a 3D character: joints, orientation, hierarchy, offsets, naming conventions and parenting.",
+          "Create control shapes for the joints: offsets, hierarchy, curves, constraints, the node editor, set driven keys and IK/FK.",
+          "Weight paint a 3D model: skinning, vertex painting and testing."
+        ],
+        "assessment": "Three criteria: skeleton and setup (20 points), controls (40) and deformation (40).",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "gamification": {
+      "name": "Gamification",
+      "code": "L.32260",
+      "testCode": "T.58124",
+      "saxionId": "986248fa-1545-11f0-8a4f-0050561f03f5",
+      "ec": 5,
+      "discipline": "des",
+      "kind": "module",
+      "summary": "Redesign an existing, non-gamified app of your choice so that people keep coming back to it. That means more than new icons or a leaderboard: using the Octalysis framework and theory on motivation and behaviour, such as white-hat and black-hat gamification and the Fogg behaviour model, you design mechanisms like time-limited events, reward structures and engagement loops. You research your users, set behavioural goals, build and test a prototype with peers and users, and show the app before and after.",
+      "tools": [
+        "Unity",
+        "Figma",
+        "itch.io"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Apply empathy research and analysis to a context or problem to define gamified outcomes.",
+          "Design and prototype a gamified intervention through iteration and review to reach specific outcomes.",
+          "Show how the theory was applied in your interventions to bring about the intended behaviour."
+        ],
+        "assessment": "You hand in a prototype (for example a Unity WebGL build on itch.io), a report of 5 to 10 pages with your empathy research, goals, iterations and test results, and a 5 to 15 minute video that explains, rather than describes, your design and shows the before and after. Three learning outcomes count 30, 40 and 30 points.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "mixed-reality-design": {
+      "name": "Mixed reality Design",
+      "code": "L.32356",
+      "testCode": "T.58188",
+      "saxionId": "d2881f60-348b-11f0-b750-0050561f03f5",
+      "ec": 5,
+      "discipline": "des",
+      "kind": "module",
+      "summary": "Take narrative design into a new dimension with virtual and mixed reality headsets, technologies with big opportunities in training, education and entertainment and real design challenges. You start in the XR Lab to experience what the technology can and cannot do. Then you pick a real case from companies and research groups in education and training, healthcare or the cultural sector, and create a proof of concept based on user research, interaction design, prototyping and testing.",
+      "tools": [
+        "Unity",
+        "XR headsets"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "User research: identify user needs, pain points and behaviour, and turn them into insights and user journeys.",
+          "Interaction design: analyse existing experiences with interaction design theory and design intuitive interactions.",
+          "Prototyping: use low-fidelity prototypes to find a proven concept, and a technical prototype to show it is feasible.",
+          "Immersive storytelling: use narrative elements in VR to deepen emotional and physical immersion.",
+          "Presentation: present your proof of concept clearly and answer questions professionally."
+        ],
+        "assessment": "The final assessment is a presentation of your proof of concept, backed by research, experiments, user tests and prototypes. You upload your research and testing documentation, your formative assessments and your slides. Five criteria are each worth up to 3 points; the total (up to 15) is converted to a grade from 1 to 10.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "networking": {
+      "name": "Networking",
+      "code": "L.32258",
+      "testCode": "T.58121",
+      "saxionId": "951c383f-1540-11f0-8a4f-0050561f03f5",
+      "ec": 5,
+      "discipline": "eng",
+      "kind": "module",
+      "summary": "Learn the networking technology behind online multiplayer games and many other connected media products. You start with TCP and UDP sockets, serialisation and application protocols, and also look at higher-level tools such as Unity's Netcode for GameObjects and HTTP requests. You design, document and build at least one client/server multiplayer game, with a Unity client and possibly a C# console server, focusing on turn-based games and robust server code.",
+      "tools": [
+        "Unity",
+        "C#",
+        "Sockets (TCP/UDP)",
+        "Netcode for GameObjects",
+        "OSC"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Understand and apply fundamental networking technology such as UDP and TCP sockets.",
+          "Design, document and implement simple networked games (protocols, state machines and flow charts).",
+          "Address common multiplayer challenges to write robust server code.",
+          "Serialise and deserialise messages and objects, possibly with tools such as OSC.",
+          "Understand how multiplayer games communicate over the internet.",
+          "Use common client-side tools for persistent information.",
+          "Understand the role of higher-level tools such as Netcode for GameObjects.",
+          "Be aware of latency in real-time games and ways to deal with it."
+        ],
+        "assessment": "You hand in one or two multiplayer games with a Unity client, of which at least one is a turn-based game using sockets, with diagrams of the protocol and states, a peer code review per game and a self-assessment. In an oral assessment you demonstrate the game with clients joining, leaving and disconnecting, and explain your code. Six criteria count equally: understanding, design and documentation, code reviews, robustness, cheat prevention, and challenges.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "advanced-rendering": {
+      "name": "Advanced rendering",
+      "code": "L.32259",
+      "testCode": "T.58123",
+      "saxionId": "9ea20b5f-1542-11f0-8a4f-0050561f03f5",
+      "ec": 5,
+      "discipline": "eng",
+      "kind": "module",
+      "summary": "Choose your own path. You pick one sufficiently complex, engine-related feature, such as a deferred rendering pipeline, collision detection, visibility culling or a ray tracer, and research, implement, test and assess it. You build your own benchmark tools, collect data under fixed conditions and compare against a baseline, and you summarise your research, charts and analysis on the Git wiki page of your implementation. Your feature proposal is approved before you start.",
+      "tools": [
+        "C++",
+        "C#",
+        "Git"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Implement complex features in a (game) engine.",
+          "Research technical topics.",
+          "Test the research with appropriate methods.",
+          "Analyse the test results and draw conclusions or propose improvements."
+        ],
+        "assessment": "Four criteria: coding (3.25 points), research (2.25), testing (2.25) and analysis (2.25). A sufficient result needs a working feature with a benchmark that writes readable data, research that explains the feature, at least two charts with a baseline on valid data, and an analysis based on them.",
+        "studentWork": []
+      },
+      "format": "Bootcamp"
+    },
+    "core-skills-4": {
+      "name": "Core skills 4",
+      "code": "L.32362",
+      "testCode": "T.58194",
+      "saxionId": "5f19a15a-3492-11f0-b750-0050561f03f5",
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "professional",
+      "summary": "Core Skills 4 moves towards professional practice and work for external clients. The first workshop series is about media literacy. In the second series you prepare the six-week group project with your team and the client: you analyse the client brief and reframe the problem, do role-based research into context, value, feasibility and ethics, and diverge and converge towards a concept. During the project a core skills coach follows your team, and you reflect on your communication, your role and the ethical impact of your work.",
+      "tools": [],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Communication: communicate clearly and professionally, verbally, visually and non-verbally.",
+          "Learn and reflect: reflect honestly on your role and set concrete development goals.",
+          "Responsibility: identify ethical risks and societal impact, and connect them to design decisions.",
+          "Research and analysis: analyse a client brief, explore several perspectives and use research to drive the concept.",
+          "Project-based working: contribute actively to the team and act on feedback."
+        ],
+        "assessment": "You keep a Learning Portfolio (PDF) with the workshop assignments, your group project reflection and self-assessments. Your teachers give the final assessment per competence.",
+        "studentWork": []
+      }
+    },
+    "pbp-4": {
+      "name": "Personal branding & Portfolio 4",
+      "code": "L.32364",
+      "testCode": "T.58195",
+      "saxionId": "37260251-3493-11f0-b750-0050561f03f5",
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "professional",
+      "summary": "Strong creative professionals can explain why and how they make things. Around the time you apply for your internship, you work on two small, self-directed projects that fill the gaps you see in your portfolio for a particular employer, role or industry. For each one you set a goal, plan, do applied research, design and develop, and reflect, and you document the journey in a devlog. You end with two portfolio items backed by an honest, professional account of how you made them.",
+      "tools": [],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Analyse portfolio quality criteria and industry expectations to set technical and creative goals.",
+          "Find and select online sources to learn what you need for a portfolio-ready project.",
+          "Plan, carry out and document a small project in a project-based, iterative way.",
+          "Combine research, design decisions and technical work into a portfolio item that shows craft and creativity.",
+          "Evaluate your process in a structured devlog: challenges, decisions and what you learned.",
+          "Evaluate your own and your peers' work and give constructive feedback."
+        ],
+        "assessment": "You hand in your devlog, the two portfolio items and at least one peer review; the items and the peer review are required to be graded. Six criteria cover your goals, planning, research, the quality of the portfolio items, how you justify decisions, and reflection. You pass with a score of 5.5 or higher.",
+        "studentWork": []
+      }
+    },
+    "the-big-project": {
+      "name": "The big project",
+      "code": "L.32366",
+      "testCode": "T.58196",
+      "saxionId": "2172c830-3494-11f0-b750-0050561f03f5",
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "project",
+      "summary": "The big group project of year 2: your team works with an external client on their assignment. At an on-site kick-off the clients pitch their assignments, and you form a team of up to six students and choose a client. You communicate with the client every week for feedback and user tests, and you promote and set up your product at the client's event or exhibition. Each project class is guided by two content teachers with complementary skills and a core skills teacher.",
+      "tools": [
+        "Unity"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Apply and extend your technical skills creatively in a multidisciplinary team.",
+          "Create a product for your chosen assignment that meets the client's requirements.",
+          "Use tools and techniques to plan a large team project.",
+          "Communicate the results and the steps in between clearly."
+        ],
+        "assessment": "You hand in the project files, a build for the target platform and a final presentation that shows how the product meets the client's requirements, the iterations and test results, and your planning. The team is graded at the final presentation by the two content teachers and the core skills teacher, on seven criteria including programming, user experience, content and art, enterprise, planning and teamwork, communication, and prototyping and testing. Grades can be adjusted individually, for example with yellow and green cards.",
+        "studentWork": []
+      },
+      "alsoKnownAs": "Group Project 4"
+    },
+    "unreal-engine": {
+      "name": "Unreal Engine",
+      "code": "L.33003",
+      "testCode": "T.59051",
+      "saxionId": "cfaf213d-32bb-11f1-a0a9-0050561f03f5",
+      "ec": 5,
+      "discipline": "ele",
+      "kind": "elective",
+      "summary": "Learn Unreal Engine by translating what you already know from Unity into Unreal workflows. Like Unity Fundamentals, it is hands-on: world building, assets, materials, lighting and post-processing, Blueprints, UMG for user interfaces, profiling and optimisation, and publishing. You build a first-person walking simulator in Unreal, with all the logic in Blueprints, as a portfolio piece in a second engine. That foundation helps during your internship, IMT&S and minor.",
+      "tools": [
+        "Unreal Engine 5",
+        "Blueprints",
+        "UMG"
+      ],
+      "exchange": false,
+      "details": {
+        "learningGoals": [
+          "Organise project assets and folders with consistent, professional naming conventions.",
+          "Structure levels with logical actor hierarchies and clear names.",
+          "Select and integrate external assets that fit visually and functionally, including proper collisions.",
+          "Create a playable landscape with Unreal's landscape and sculpting tools.",
+          "Create custom materials and material instances to control the look of the environment and objects.",
+          "Set up basic lighting and environment with Unreal's lighting and post-processing tools.",
+          "Create reusable, modular gameplay elements with Blueprints and Blueprint classes.",
+          "Create a functional, responsive user interface with UMG (Unreal Motion Graphics).",
+          "Package and export an optimised build that runs outside the Unreal Editor."
+        ],
+        "assessment": "You hand in a self-evaluation, a screenshot of your game running full screen in a build, and a video of at most 15 minutes that shows a working build and explains the score you gave yourself on each criterion. Nine criteria count one point each (project and scene structure, assets, terrain, materials, lighting, Blueprints, UMG and optimisation), plus one point for a complete hand-in.",
+        "studentWork": []
+      }
+    },
+    "music-production-fundamentals": {
+      "name": "Music production fundamentals",
+      "code": "L.33004",
+      "testCode": "T.59052",
+      "saxionId": "49eec02a-32bc-11f1-a0a9-0050561f03f5",
+      "ec": 5,
+      "discipline": "ele",
+      "kind": "elective",
+      "summary": "An introduction to the skills and mindset of music production. You learn how sound behaves, how audio tools work and how creative decisions affect what the listener hears, as a foundation for sound design, game audio, music and interactive media. The course opens with three weeks of self-study (Ableton's online Learning Music and Learning Synths courses), followed by bootcamps on drum programming, arrangement, melody and harmony, sound design and remixing.",
+      "tools": [
+        "Ableton Live"
+      ],
+      "exchange": false,
+      "details": {
+        "learningGoals": [
+          "Mix your own music with standard tools such as EQ, compression, panning and reverb, for a balanced, intentional sound.",
+          "Design and select sounds by creating or modifying synth presets, with an understanding of synthesis and timbre.",
+          "Apply basic music theory (scales, keys and chord progressions) in your own compositions.",
+          "Use a digital audio workstation independently to record, edit, arrange and produce a complete piece of music."
+        ],
+        "assessment": "You hand in at least two fully produced tracks (at least one with clear harmony) as 24-bit WAV files, the DAW projects, a short video that explains your most complex synth patch, and a written course evaluation. All work must be original and made during the course. Four criteria (mix quality, sound design and synthesis, music theory, and DAW workflow) each score 0 to 3 points, and every criterion must be at least sufficient. A total of 4 points gives a 6.0, and each extra point adds half a grade point, up to a 10 for 12 points.",
+        "studentWork": []
+      }
+    },
+    "internship-cmgt": {
+      "name": "Internship",
+      "code": "L.24356",
+      "testCode": "T.50469",
+      "saxionId": "73a72ddb-624d-11e8-a6c3-005056bc19a7",
+      "ec": 30,
+      "discipline": "pro",
+      "kind": "internship",
+      "summary": "Twenty weeks (100 working days) at a company whose work overlaps with CMGT, such as a game studio or another creative media company, in the Netherlands or abroad. You write an internship plan with your own learning goals, work on real projects with a company coach, and keep in touch with a Saxion internship coach, who visits the company. Halfway through you share your experiences at a return session at Saxion. The internship focuses on four competences: communication, technical research and analysis, learning and reflecting, and an enterprising attitude.",
+      "tools": [
+        "Industry"
+      ],
+      "exchange": false,
+      "details": {
+        "learningGoals": [
+          "Communication: present your work, communicate with stakeholders and report professionally.",
+          "Enterprising attitude: show commitment, adapt to the company's culture and work independently.",
+          "Learning and reflecting: justify choices, work on your learning goals and use feedback.",
+          "Technical research and analysis: apply, broaden and deepen your professional knowledge in new situations."
+        ],
+        "assessment": "You can start once you have your propaedeutic certificate and at least 48 EC from year 2, and the company has been approved. You hand in an internship report of at most 25 pages, approved by the company, and the company coach's assessment form, and you present your internship in week 20 to your internship coach and a second assessor. Communication counts 30%, enterprising attitude 20%, learning and reflecting 30% and technical research and analysis 20%.",
+        "studentWork": []
+      }
+    },
+    "minor": {
+      "name": "Minor",
+      "code": null,
+      "testCode": null,
+      "saxionId": null,
+      "ec": 30,
+      "discipline": "pro",
+      "kind": "minor-slot",
+      "summary": "Choose a minor that deepens or broadens your profile: one of CMGT's own minors (Skilled, Creative Design & Technology or Beginning Serious Game Design), another Saxion minor, or a minor elsewhere in the Netherlands or abroad.",
+      "tools": [],
+      "exchange": false,
+      "details": {
+        "learningGoals": [],
+        "assessment": "",
+        "studentWork": []
+      }
+    },
+    "project-imts": {
+      "name": "Project IMT&S",
+      "code": "L.31336",
+      "testCode": "T.57035",
+      "saxionId": "976def6d-443e-11ef-b1f3-0050561f03f5",
+      "ec": 30,
+      "discipline": "pro",
+      "kind": "project",
+      "summary": "Immersive Technologies & Storytelling (IMT&S) is the first semester of your graduation phase. You join the IMT&S learning community at Saxion's XR Lab and work in interdisciplinary teams, with artists, designers, engineers and students from other disciplines, on complex assignments for real clients. Applied research is part of the work: you research to inform, support and evaluate your team's decisions, apply what you know in unfamiliar situations, and share new knowledge about emerging technology. A team coach guides the project and a research coach guides your research.",
+      "tools": [],
+      "exchange": false,
+      "details": {
+        "learningGoals": [
+          "Research and analyse: do relevant applied research, including testing and validation, and use the findings to justify decisions.",
+          "Conceptualise: define the problem and develop feasible concepts that meet user or stakeholder needs, improved with feedback.",
+          "Design and realise: turn concepts into functional, usable products with the right skills, tools and workflows.",
+          "Work in a project-based way: plan and organise your work, communicate clearly with team, coaches and client, and work increasingly independently."
+        ],
+        "assessment": "You hand in a research report of at most 7,000 words, the products you made, a peer review, your final presentation slides and, with your team, a promotional trailer. A first and a second assessor grade you individually on four competences (researching and analysing, conceptualising, designing, and working in a project-based way), each worth 25 points, at end level 2. Every competence must be at least sufficient; the score divided by 10 is your grade.",
+        "studentWork": []
+      }
+    },
+    "graduation": {
+      "name": "Graduation Internship",
+      "code": "L.24360",
+      "testCode": "T.50474",
+      "saxionId": "1e94d18e-625d-11e8-a6c3-005056bc19a7",
+      "ec": 30,
+      "discipline": "pro",
+      "kind": "graduation",
+      "summary": "The second half of your graduation year: a semester-long graduation assignment that fits your professional ambitions, at a company, for freelance clients, in a research group such as the XR Lab, or in your own company. You develop a product or service for a real problem, prototype, test and iterate on it with feedback, and document and reflect on your process. The focus is on professional autonomy: working independently, making well-considered decisions and taking ownership, as the step from student to junior professional. A graduation teacher supervises you, and you meet regularly in a graduation circle of 10 to 12 students.",
+      "tools": [],
+      "exchange": false,
+      "details": {
+        "learningGoals": [
+          "Apply and integrate the knowledge and skills from the whole programme in a real graduation assignment.",
+          "Independently and methodically analyse a problem and develop a solution for a client or the professional field.",
+          "Act as a reflective practitioner who contributes to innovation by reflecting on your own practice.",
+          "Fulfil a professional role by carrying out professional tasks at the appropriate level."
+        ],
+        "assessment": "You hand in a graduation dossier: a report (or hybrid documentation) that describes and justifies your process and reflects on your learning, your professional product(s), a poster, a video showcase and an advisory form from your company supervisor. Your graduation teacher and a second assessor each review the whole dossier, without a live presentation, and decide the grade together. Project IMT&S and the Graduation Internship are graded separately, but together they form your graduation. You can start once you have passed year 1 and have at most 9 EC of later modules left.",
+        "studentWork": []
+      }
+    },
+    "minor-cdt": {
+      "name": "Creative Design & Technology",
+      "short": "CDT",
+      "code": null,
+      "testCode": null,
+      "saxionId": null,
+      "ec": 30,
+      "discipline": "pro",
+      "kind": "minor",
+      "url": "https://www.saxion.edu/course-catalogue/2026-2027/minor?program=e0cac528-23d2-11e9-9450-005056bc19a8",
+      "offered": [
+        "fall",
+        "spring"
+      ],
+      "exchange": true,
+      "summary": "A minor for students with a more creative, less technical background, open to exchange students.\n\nYou learn to use technology to solve problems and build playful, useful products.\n\nThe minor has four courses: Design Thinking, where you design a digital product with the Double Diamond model and real users; Programming in Processing; Incredible Machines, where you build an interactive physical machine with Arduino, sensors, motors, 3D printing and laser cutting in the FabLab; and Showcase, a ten-week individual project in which you make your own game, app or interactive installation.",
+      "tools": [
+        "Processing",
+        "Arduino",
+        "FabLab (3D printing, laser cutting)"
+      ],
+      "details": {
+        "learningGoals": [
+          "Design a digital product for a real audience with the design thinking process, research and prototyping.",
+          "Program interactive applications in Processing that can communicate with other programs.",
+          "Build an interactive physical product with sensors, actuators, Arduino and rapid prototyping.",
+          "Extend your creative and technical skills in a product of your own, document the process and publish it in an online portfolio."
+        ],
+        "assessment": "Each course is assessed separately: Design Thinking with a report (5 EC), Programming with a digital exam (5 EC), Incredible Machines with a presentation (5 EC) and Showcase with an assessment of your product, process report and online portfolio (15 EC).",
+        "studentWork": []
+      },
+      "openTo": [
+        "CMGT students",
+        "Exchange students",
+        "Kies op Maat (KOM) students",
+        "Students from other Saxion programmes"
+      ],
+      "courses": [
+        "cdt-design-thinking",
+        "cdt-programming",
+        "cdt-incredible-machines",
+        "cdt-showcase"
+      ]
+    },
+    "minor-bsgd": {
+      "name": "Beginning Serious Game Design",
+      "short": "BSGD",
+      "code": "M.1337",
+      "testCode": null,
+      "saxionId": null,
+      "ec": 30,
+      "discipline": "pro",
+      "kind": "minor",
+      "url": "https://www.saxion.edu/programmes/exchange-programme/beginning-serious-game-design",
+      "offered": [
+        "fall",
+        "spring"
+      ],
+      "exchange": true,
+      "summary": "Create a fun, challenging and immersive 3D serious game with a serious message: a game that raises awareness, breaks behavioural patterns, teaches motor skills or conditions a player.\n\nYou learn game development in Unity, 3D modelling and texturing in Maya, animation, scripting, storytelling, UI, sound and level design, and gamification.\n\nThe minor is taught in English and needs no prior knowledge; experience with graphic software or programming helps. You need a good laptop, preferably with a dedicated graphics card.",
+      "tools": [
+        "Unity",
+        "Maya"
+      ],
+      "details": {
+        "learningGoals": [
+          "Unity Fundamentals: terrain building, scripting, asset management, animation, VFX and SFX in Unity.",
+          "Design Fundamentals: storytelling, narrative design, game mechanics, UI/UX design and level design.",
+          "Art Fundamentals: 3D modelling and texturing in Maya.",
+          "Gamification: the theory behind games, and using it to make a game challenging, immersive or addictive.",
+          "Project Serious Game: translate a frame from reality into the mechanics, narrative, aesthetics and economy of a game, using metaphors, and test, justify and build it."
+        ],
+        "assessment": "Unity Fundamentals, Design Fundamentals and Art Fundamentals are individual assignments. Gamification and the final project, Create a 3D Serious Game, are group assignments.",
+        "studentWork": []
+      },
+      "openTo": [
+        "Exchange students",
+        "Kies op Maat (KOM) students",
+        "Students from other Saxion programmes"
+      ],
+      "courses": [
+        "bsgd-unity-fundamentals",
+        "bsgd-design-fundamentals",
+        "bsgd-serious-game-design",
+        "bsgd-serious-game"
+      ],
+      "choice": [
+        [
+          "bsgd-art-fundamentals",
+          "bsgd-programming-fundamentals"
+        ]
+      ]
+    },
+    "minor-skilled": {
+      "name": "Skilled",
+      "short": "Skilled",
+      "code": "M.ACT.818",
+      "testCode": null,
+      "saxionId": null,
+      "ec": 30,
+      "discipline": "pro",
+      "kind": "minor",
+      "url": null,
+      "offered": [
+        "fall",
+        "spring"
+      ],
+      "exchange": false,
+      "summary": "Nearly half of the people in the creative industries work as freelancers, and they need a strong portfolio and a lot of self-discipline.\n\nIn this minor you play a freelancer who has been hired for a product that needs exactly the skills you want to master.\n\nYou choose a skillset related to CMGT and work through the Double Diamond phases (discover, define, develop, deliver): you research the workflow, tools and knowledge, design and build your product, and collect feedback from experts.\n\nYour coach acts as the client and monitors your planning, quality and progress. The result is outstanding portfolio content.",
+      "tools": [],
+      "details": {
+        "learningGoals": [
+          "Conduct technical research and analysis independently.",
+          "Show thorough knowledge of current digital technologies in your chosen topic.",
+          "Show an innovative, creative attitude in defining and elaborating aesthetic, functional and quality criteria for the product.",
+          "Test the (technical) results repeatedly, in every phase, on their effect on behaviour and perception.",
+          "Develop a product with a predefined workflow, after analysing the context and designing the solution.",
+          "Show a high level of self-discipline and accountability in work ethic and consistency.",
+          "Describe quality assurance measures for every phase and adjust your actions systematically based on feedback.",
+          "Present yourself and your work professionally and well documented to third parties."
+        ],
+        "assessment": "About every four weeks you present your progress and planning to your coach in an evaluation, graded on logbook, presentation, quality assurance and planning; all three must be at least a 6. You finish with an individual final presentation of your product, a product demonstration and a final report of 4,000 to 8,000 words. You need to have completed year 1 and all Personal Branding & Portfolio modules."
+      },
+      "openTo": [
+        "CMGT students"
+      ]
+    },
+    "cdt-design-thinking": {
+      "name": "Design Thinking",
+      "code": "L.26849",
+      "testCode": null,
+      "saxionId": null,
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "minor-course",
+      "minorOf": "minor-cdt",
+      "summary": "Design a digital product for a real audience with the Double Diamond model: research, ideation, prototyping and testing with real users.",
+      "tools": [],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Design a digital product for a real audience with the design thinking process, research and prototyping."
+        ],
+        "assessment": "Report",
+        "studentWork": []
+      },
+      "url": "https://www.saxion.edu/course-catalogue/2026-2027/minor?program=e0cac528-23d2-11e9-9450-005056bc19a8&course=411b0118-53eb-11ea-8cd4-005056b22f8b"
+    },
+    "cdt-programming": {
+      "name": "Programming in Processing",
+      "code": "L.29118",
+      "testCode": null,
+      "saxionId": null,
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "minor-course",
+      "minorOf": "minor-cdt",
+      "summary": "Learn to program interactive applications in Processing, including applications that communicate with other programs.",
+      "tools": [
+        "Processing"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Program interactive applications in Processing that can communicate with other programs."
+        ],
+        "assessment": "Digital exam",
+        "studentWork": []
+      },
+      "url": "https://www.saxion.edu/course-catalogue/2026-2027/minor?program=e0cac528-23d2-11e9-9450-005056bc19a8&course=8f304be8-b3f1-11ec-8bbd-005056b22f8b"
+    },
+    "cdt-incredible-machines": {
+      "name": "Incredible Machines",
+      "code": "L.26044",
+      "testCode": null,
+      "saxionId": null,
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "minor-course",
+      "minorOf": "minor-cdt",
+      "summary": "Build an interactive physical machine with Arduino, sensors and motors, using 3D printing and laser cutting in the FabLab.",
+      "tools": [
+        "Arduino",
+        "FabLab (3D printing, laser cutting)"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Build an interactive physical product with sensors, actuators, Arduino and rapid prototyping."
+        ],
+        "assessment": "Presentation",
+        "studentWork": []
+      },
+      "url": "https://www.saxion.edu/course-catalogue/2026-2027/minor?program=e0cac528-23d2-11e9-9450-005056bc19a8&course=d76e1e8e-6cb1-11e9-997b-005056bc19a8"
+    },
+    "cdt-showcase": {
+      "name": "Showcase",
+      "code": "L.26850",
+      "testCode": null,
+      "saxionId": null,
+      "ec": 15,
+      "discipline": "pro",
+      "kind": "minor-course",
+      "minorOf": "minor-cdt",
+      "summary": "A ten-week individual project in which you make your own game, app or interactive installation, document the process and publish it in an online portfolio.",
+      "tools": [],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Extend your creative and technical skills in a product of your own, document the process and publish it in an online portfolio."
+        ],
+        "assessment": "Assessment of your product, process report and online portfolio",
+        "studentWork": []
+      },
+      "url": "https://www.saxion.edu/course-catalogue/2026-2027/minor?program=e0cac528-23d2-11e9-9450-005056bc19a8&course=113f312e-53ed-11ea-8cd4-005056b22f8b"
+    },
+    "bsgd-unity-fundamentals": {
+      "name": "Unity fundamentals",
+      "code": "L.33005",
+      "testCode": null,
+      "saxionId": null,
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "minor-course",
+      "minorOf": "minor-bsgd",
+      "summary": "Terrain building, scripting, asset management, animation, VFX and SFX in Unity.",
+      "tools": [
+        "Unity"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Unity Fundamentals: terrain building, scripting, asset management, animation, VFX and SFX in Unity."
+        ],
+        "assessment": "Individual assignment",
+        "studentWork": []
+      },
+      "url": "https://www.saxion.edu/course-catalogue/2026-2027/minor?program=43d256ee-f41a-11ef-9bc6-0050561f03f5&course=2e4df11b-32c2-11f1-a0a9-0050561f03f5"
+    },
+    "bsgd-design-fundamentals": {
+      "name": "Design fundamentals",
+      "code": "L.33006",
+      "testCode": null,
+      "saxionId": null,
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "minor-course",
+      "minorOf": "minor-bsgd",
+      "summary": "Storytelling, narrative design, game mechanics, UI/UX design and level design.",
+      "tools": [],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Design Fundamentals: storytelling, narrative design, game mechanics, UI/UX design and level design."
+        ],
+        "assessment": "Individual assignment",
+        "studentWork": []
+      },
+      "url": "https://www.saxion.edu/course-catalogue/2026-2027/minor?program=43d256ee-f41a-11ef-9bc6-0050561f03f5&course=6380de93-32c2-11f1-a0a9-0050561f03f5"
+    },
+    "bsgd-serious-game-design": {
+      "name": "Serious game design",
+      "code": null,
+      "testCode": null,
+      "saxionId": null,
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "minor-course",
+      "minorOf": "minor-bsgd",
+      "summary": "The theory behind games, and how to use it to make a game challenging, immersive or addictive, with a serious message.",
+      "tools": [],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Gamification: the theory behind games, and using it to make a game challenging, immersive or addictive."
+        ],
+        "assessment": "Group assignment",
+        "studentWork": []
+      }
+    },
+    "bsgd-art-fundamentals": {
+      "name": "Art fundamentals",
+      "code": "L.33007",
+      "testCode": null,
+      "saxionId": null,
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "minor-course",
+      "minorOf": "minor-bsgd",
+      "summary": "3D modelling and texturing in Maya.",
+      "tools": [
+        "Maya"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Art Fundamentals: 3D modelling and texturing in Maya."
+        ],
+        "assessment": "Individual assignment",
+        "studentWork": []
+      },
+      "url": "https://www.saxion.edu/course-catalogue/2026-2027/minor?program=43d256ee-f41a-11ef-9bc6-0050561f03f5&course=8d9a261c-32c2-11f1-a0a9-0050561f03f5"
+    },
+    "bsgd-programming-fundamentals": {
+      "name": "Programming fundamentals",
+      "code": null,
+      "testCode": null,
+      "saxionId": null,
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "minor-course",
+      "minorOf": "minor-bsgd",
+      "summary": "Built on Unity Fundamentals and taught in the same bootcamp format, this module covers the programming side of Unity. You learn the basics of C# (variables, control structures, methods and classes), Unity's component-based way of programming, and the vector maths and physics behind movement, collisions and interactions. You design and build a simple 3D game of your own and write all the scripts that make it work.",
+      "tools": [
+        "Unity",
+        "C#",
+        "Visual Studio"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Game creation: combine programming, Unity components, maths and physics into a complete, playable game.",
+          "Programming fundamentals: use basic C# skills, including variables, control structures, methods and classes.",
+          "Unity component programming: use Unity's component-based model to create and connect interactive GameObjects.",
+          "Vector maths and physics: use vector maths and Unity's physics system for movement, collisions and interactions."
+        ],
+        "assessment": "You hand in your own 3D game, made in Unity, which must run as a standalone build. It is graded on four equally weighted criteria that match the learning goals, each worth 2.5 points. A game that copies a bootcamp project, or code copied from a tutorial without adaptation, is insufficient. You need a laptop that can run Unity; experience with other engines helps but is not required.",
+        "studentWork": []
+      }
+    },
+    "bsgd-serious-game": {
+      "name": "Project: Create a 3D Serious Game",
+      "code": "L.33008",
+      "testCode": null,
+      "saxionId": null,
+      "ec": 10,
+      "discipline": "pro",
+      "kind": "minor-course",
+      "minorOf": "minor-bsgd",
+      "summary": "Translate a frame from reality into the mechanics, narrative, aesthetics and economy of a game, using metaphors, then test, justify and build it.",
+      "tools": [
+        "Unity",
+        "Maya"
+      ],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "Project Serious Game: translate a frame from reality into the mechanics, narrative, aesthetics and economy of a game, using metaphors, and test, justify and build it."
+        ],
+        "assessment": "Group assignment",
+        "studentWork": []
+      },
+      "url": "https://www.saxion.edu/course-catalogue/2026-2027/minor?program=43d256ee-f41a-11ef-9bc6-0050561f03f5&course=b2aa85b3-32c2-11f1-a0a9-0050561f03f5"
+    },
+    "minor-hcc": {
+      "name": "How to Create Killer Content",
+      "short": "Killer Content",
+      "code": null,
+      "testCode": null,
+      "saxionId": null,
+      "ec": 30,
+      "discipline": "pro",
+      "kind": "minor",
+      "url": "https://www.saxion.edu/course-catalogue/2026-2027/minor?program=ca120772-ca7d-11e5-95a1-24ee20524153",
+      "offered": [
+        "fall",
+        "spring"
+      ],
+      "exchange": true,
+      "exchangeOnly": true,
+      "summary": "How to Create Killer Content teaches you to create a story, translate it into a concept that engages a target group, and build long-lasting relationships. You analyse international campaigns such as those of Nike and Adidas, learn to recognise trends, and work as a young professional for real companies.\n\nThe programme takes twenty weeks in two series of ten weeks. The first series covers the theory of content marketing and training in creativity, storytelling and visualisation with Photoshop, Illustrator and video. In the second series you create your own marketing campaign, including the deliverables.\n\nFor second-year or higher bachelor students interested in creative media, communication or marketing, from any programme except Creative Business.",
+      "tools": [
+        "Photoshop",
+        "Illustrator",
+        "Video"
+      ],
+      "openTo": [
+        "Exchange students"
+      ],
+      "details": {
+        "learningGoals": [],
+        "assessment": null,
+        "studentWork": []
+      },
+      "courses": [
+        "hcc-analysis",
+        "hcc-storytelling",
+        "hcc-concept",
+        "hcc-prototype",
+        "hcc-pitch",
+        "hcc-professional"
+      ]
+    },
+    "hcc-analysis": {
+      "name": "Analyses concepts & strategy",
+      "code": null,
+      "testCode": null,
+      "saxionId": null,
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "minor-course",
+      "minorOf": "minor-hcc",
+      "url": "https://www.saxion.edu/course-catalogue/2026-2027/minor?program=ca120772-ca7d-11e5-95a1-24ee20524153",
+      "summary": "",
+      "tools": [],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "How to make a marketing analysis",
+          "Theories of marketing communication"
+        ],
+        "assessment": null,
+        "studentWork": []
+      }
+    },
+    "hcc-storytelling": {
+      "name": "Storytelling & visualisation",
+      "code": null,
+      "testCode": null,
+      "saxionId": null,
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "minor-course",
+      "minorOf": "minor-hcc",
+      "url": "https://www.saxion.edu/course-catalogue/2026-2027/minor?program=ca120772-ca7d-11e5-95a1-24ee20524153",
+      "summary": "",
+      "tools": [],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "How to tell a story",
+          "Theories about creative crafts"
+        ],
+        "assessment": null,
+        "studentWork": []
+      }
+    },
+    "hcc-concept": {
+      "name": "Concept development & creativity",
+      "code": null,
+      "testCode": null,
+      "saxionId": null,
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "minor-course",
+      "minorOf": "minor-hcc",
+      "url": "https://www.saxion.edu/course-catalogue/2026-2027/minor?program=ca120772-ca7d-11e5-95a1-24ee20524153",
+      "summary": "",
+      "tools": [],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "How to think creatively and how to train the brain",
+          "How to create a concept",
+          "How to create a creative strategy",
+          "How to integrate knowledge, insights, attitudes and skills of various subject-specific disciplines from the perspective of a professional"
+        ],
+        "assessment": null,
+        "studentWork": []
+      }
+    },
+    "hcc-prototype": {
+      "name": "Prototype",
+      "code": null,
+      "testCode": null,
+      "saxionId": null,
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "minor-course",
+      "minorOf": "minor-hcc",
+      "url": "https://www.saxion.edu/course-catalogue/2026-2027/minor?program=ca120772-ca7d-11e5-95a1-24ee20524153",
+      "summary": "",
+      "tools": [],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "How to build content based on a creative strategy",
+          "How to use creative software, and how to use software creatively"
+        ],
+        "assessment": null,
+        "studentWork": []
+      }
+    },
+    "hcc-pitch": {
+      "name": "Pitch",
+      "code": null,
+      "testCode": null,
+      "saxionId": null,
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "minor-course",
+      "minorOf": "minor-hcc",
+      "url": "https://www.saxion.edu/course-catalogue/2026-2027/minor?program=ca120772-ca7d-11e5-95a1-24ee20524153",
+      "summary": "",
+      "tools": [],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "How to pitch in a professional way",
+          "How to sell a story"
+        ],
+        "assessment": null,
+        "studentWork": []
+      }
+    },
+    "hcc-professional": {
+      "name": "Professional attitude & growth",
+      "code": null,
+      "testCode": null,
+      "saxionId": null,
+      "ec": 5,
+      "discipline": "pro",
+      "kind": "minor-course",
+      "minorOf": "minor-hcc",
+      "url": "https://www.saxion.edu/course-catalogue/2026-2027/minor?program=ca120772-ca7d-11e5-95a1-24ee20524153",
+      "summary": "",
+      "tools": [],
+      "exchange": true,
+      "details": {
+        "learningGoals": [
+          "How to act in an editorial team",
+          "How to explain a chosen strategy"
+        ],
+        "assessment": null,
+        "studentWork": []
+      }
+    },
+    "minor-abroad": {
+      "name": "Study Abroad",
+      "short": "Study Abroad",
+      "code": null,
+      "testCode": null,
+      "saxionId": null,
+      "ec": 30,
+      "discipline": "pro",
+      "kind": "minor",
+      "url": "https://www.saxion.nl/opleidingen/minoren/s/study-abroad/study-abroad-studeer-4-6-maanden-aan-een-partneruniversiteit",
+      "offered": [
+        "fall",
+        "spring"
+      ],
+      "exchange": false,
+      "openTo": [
+        "CMGT students"
+      ],
+      "summary": "Spend 4 to 6 months at one of Saxion's partner universities, inside or outside Europe, and take a package of 30 EC there as your minor. You go in the first or the second semester.\n\nTogether with the CMGT exchange coordinator you choose a university and the courses you will follow. Places can be limited. Within the European Economic Area (and Turkey) you can get an Erasmus+ grant; for other destinations Saxion has a limited number of other grants.\n\nYou are assessed by the partner university. Your transcript of records comes back to Saxion and your credits are added to your study results.",
+      "tools": [],
+      "details": {},
+      "links": [
+        [
+          "Study Abroad on saxion.nl",
+          "https://www.saxion.nl/opleidingen/minoren/s/study-abroad/study-abroad-studeer-4-6-maanden-aan-een-partneruniversiteit"
+        ]
+      ],
+      "external": true
+    },
+    "minor-kom": {
+      "name": "Kies op Maat",
+      "short": "Kies op Maat",
+      "code": null,
+      "testCode": null,
+      "saxionId": null,
+      "ec": 30,
+      "discipline": "pro",
+      "kind": "minor",
+      "url": "https://www.kiesopmaat.nl/",
+      "offered": [
+        "fall",
+        "spring"
+      ],
+      "exchange": false,
+      "openTo": [
+        "CMGT students"
+      ],
+      "summary": "Take a minor or courses at another university of applied sciences or university in the Netherlands. Kies op Maat makes this easy and often free of charge: you choose a module, sign a learning agreement, enrol, and the module is recognised by CMGT.\n\nThe enrolment period on kiesopmaat.nl can differ from Saxion's, so check the dates early.",
+      "tools": [],
+      "details": {},
+      "links": [
+        [
+          "Minors outside Saxion (saxion.nl)",
+          "https://www.saxion.nl/opleidingen/minoren#kan-ik-ook-een-minor-volgen-buiten-saxion"
+        ],
+        [
+          "kiesopmaat.nl",
+          "https://www.kiesopmaat.nl/"
+        ],
+        [
+          "MijnSaxion: minor (Saxion account needed)",
+          "https://mijn.saxion.nl/students/knowledgebase/topics/for-all-programmes-studenten/minor"
+        ]
+      ],
+      "external": true
+    },
+    "minor-bda": {
+      "name": "Business & Data Analytics",
+      "short": "BDA",
+      "code": "M.1182",
+      "testCode": null,
+      "saxionId": null,
+      "ec": 30,
+      "discipline": "pro",
+      "kind": "minor",
+      "url": "https://www.saxion.nl/opleidingen/en/minoren/b/business-and-data-analytics",
+      "offered": [
+        "fall"
+      ],
+      "exchange": false,
+      "openTo": [
+        "CMGT students",
+        "Students from other Saxion programmes",
+        "Students from other universities"
+      ],
+      "summary": "A Saxion minor in English where you work in multidisciplinary teams on a real company challenge: you turn raw data into insights, dashboards and recommendations.\n\nWeeks 1 to 7 are workshops at Saxion (for example Power BI, SQL, Python, data visualisation, AI applications, UX/UI, business models and pitching) while your team starts the company assignment. Weeks 8 to 10 are an international study trip (Vietnam, the USA and/or Europe). In weeks 11 to 19 you work four days a week on the company project and deliver a usable result for your client.\n\nStarts in September, in Enschede, with a kick-off in June. Places are limited.",
+      "tools": [],
+      "details": {},
+      "links": [
+        [
+          "Business and Data Analytics on saxion.nl",
+          "https://www.saxion.nl/opleidingen/en/minoren/b/business-and-data-analytics"
+        ]
+      ],
+      "external": true
+    },
+    "minor-saxion": {
+      "name": "Other Saxion minors",
+      "short": "Other Saxion minors",
+      "code": null,
+      "testCode": null,
+      "saxionId": null,
+      "ec": 30,
+      "discipline": "pro",
+      "kind": "minor",
+      "url": "https://saxion.nl/minoren",
+      "offered": [
+        "fall",
+        "spring"
+      ],
+      "exchange": false,
+      "openTo": [
+        "CMGT students"
+      ],
+      "summary": "Choose one of the many other Saxion minors: deepen your own field, broaden outside it, or discover something completely different. Most minors are 30 EC, full-time for one semester, and start in September or February.\n\nCheck the content, the entry requirements, who the minor is for, and when and where it runs. Some minors have a limited number of places.",
+      "tools": [],
+      "details": {},
+      "links": [
+        [
+          "Saxion minors (saxion.nl)",
+          "https://saxion.nl/minoren"
+        ],
+        [
+          "MijnSaxion: minor (Saxion account needed)",
+          "https://mijn.saxion.nl/students/knowledgebase/topics/for-all-programmes-studenten/minor"
+        ]
+      ],
+      "external": true
+    }
+  }
+}
