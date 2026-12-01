@@ -9,19 +9,19 @@
   "disciplines": {
     "eng": {
       "label": "Engineering",
-      "colour": "#60a5fa"
+      "colour": "#399CD3"
     },
     "des": {
       "label": "Design",
-      "colour": "#4ade80"
+      "colour": "#46DB70"
     },
     "art": {
       "label": "Art",
-      "colour": "#f472b6"
+      "colour": "#E25050"
     },
     "pro": {
       "label": "Projects & professional development",
-      "colour": "#fce8a2"
+      "colour": "#FFCB27"
     },
     "all": {
       "label": "All roles",
