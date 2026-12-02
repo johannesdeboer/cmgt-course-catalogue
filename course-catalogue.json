@@ -478,6 +478,9 @@
     "unreal-engine",
     "music-production-fundamentals"
   ],
+  "defaultCourseImage": {
+    "url": "https://www.cmgtsaxion.nl/wp-content/uploads/2026/12/header-cmgt-creative-media-and-game-technologies-1024x512.webp"
+  },
   "courses": {
     "art-fundamentals": {
       "name": "Art fundamentals",
