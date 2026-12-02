@@ -487,7 +487,7 @@
       "ec": 5,
       "discipline": "art",
       "kind": "module",
-      "summary": "Game artists make the assets that give a game its look, and they help the team understand visual ideas. This module teaches you to produce 3D art assets, the kind most modern games rely on, and to communicate ideas with art briefs and concept sheets. You go from visual research and a concept sheet to modelling in Maya, UV mapping, PBR texturing in Substance 3D Painter and lighting in Unity, and you end with a lit 3D diorama of a room, optimised to game industry standards.",
+      "summary": "You model, texture and light a 3D diorama of a room, and get it running in Unity at a quality a game studio would accept.\n\nBefore you open Maya you collect references and make a concept sheet, because game artists also have to explain their ideas to the rest of the team. Then you model in Maya, unwrap the UVs, texture in Substance 3D Painter and light the scene in Unity.",
       "tools": [
         "Maya",
         "Substance 3D Painter",
@@ -520,7 +520,7 @@
       "ec": 5,
       "discipline": "des",
       "kind": "module",
-      "summary": "Beautiful art and bug-free code can still add up to a meaningless experience if the design is missing. In this module you learn the basic design skills CMGT builds on, and you learn to work iteratively, with prototyping and playtesting at the centre. Using a Unity template made with Yarn Spinner and existing assets, you design and build a short 3D narrative game with relevant goals and mechanics, an engaging story, clear and accessible UI, and well-edited audio.",
+      "summary": "Great art and clean code still make a boring game if nobody designed it. Here you learn to design by making: build a prototype, playtest it, change it, test again.\n\nYou make a short 3D story game in Unity, starting from a template with Yarn Spinner and ready-made assets. You decide the goals, the mechanics, the story, the UI and the sound.",
       "tools": [
         "Unity",
         "Yarn Spinner",
@@ -549,7 +549,7 @@
       "ec": 5,
       "discipline": "eng",
       "kind": "module",
-      "summary": "Built on Unity Fundamentals and taught in the same bootcamp format, this module covers the programming side of Unity. You learn the basics of C# (variables, control structures, methods and classes), Unity's component-based way of programming, and the vector maths and physics behind movement, collisions and interactions. You design and build a simple 3D game of your own and write all the scripts that make it work.",
+      "summary": "You write every script of your own small 3D game in Unity.\n\nThe module runs in the same bootcamp format as Unity fundamentals. You learn C# and Unity's component system. And you learn the vector maths and physics that make things move and collide.",
       "tools": [
         "Unity",
         "C#",
@@ -576,7 +576,7 @@
       "ec": 5,
       "discipline": "all",
       "kind": "bootcamp",
-      "summary": "Every CMGT student starts here. In a hands-on bootcamp you learn to find your way around Unity, one of the leading game engines and the core engine of year 1. You organise projects and scenes, work with prefabs and external assets, sculpt a terrain, set up colliders and physics, and add keyframed animation, a user interface, particles, 2D and 3D audio and lighting. You end with your own third-person walking simulator with simple goals, such as collecting items or solving puzzles.",
+      "summary": "Every CMGT student starts here, whatever their role. In a few intensive weeks you learn your way around Unity, the engine you use for all of year 1.\n\nYou end with your own third-person walking simulator. The player explores a terrain and collects things or solves puzzles. Ten parts of the game each count for one point.",
       "tools": [
         "Unity"
       ],
@@ -632,7 +632,7 @@
       "ec": 5,
       "discipline": "pro",
       "kind": "professional",
-      "summary": "Your first look at the creative industry and your place in it. You research job platforms, vacancies and professional portfolios to see what junior, medior and senior roles ask for, and you reflect on your strengths, challenges and long-term goals. You learn from internship presentations by senior students and from an interview with one of them, and you set up your own online portfolio.",
+      "summary": "Who is hiring in the creative industry, and what do they ask from a junior? You find out by going through vacancies, job sites and the portfolios of people already working there.\n\nYou also interview a senior student about their internship, think about what you are good at and where you want to go, and put your first online portfolio live.",
       "tools": [],
       "exchange": true,
       "details": {
@@ -654,7 +654,7 @@
       "ec": 5,
       "discipline": "pro",
       "kind": "project",
-      "summary": "Your first group project. In a team of four to six students you make a simple 3D single-player game in Unity that can be played from main menu to final scene in 3 to 5 minutes, with keyboard and mouse. The main content is your own: 2D and 3D art, music and sound, code and text. Free external assets are allowed for secondary content when your teachers approve them and you credit them. Over three full-time weeks you show your progress in weekly sprint reviews, guided by two content teachers and a core skills teacher.",
+      "summary": "Your first group project, three full-time weeks with four to six students. Together you make a small 3D single-player game in Unity, playable from the main menu to the final scene in 3 to 5 minutes.\n\nThe main content is your own: art, sound, code and text. You may use free assets for secondary things if your teachers agree and you credit them. Every week you show your progress in a sprint review.",
       "tools": [
         "Unity"
       ],
@@ -711,7 +711,7 @@
       "ec": 5,
       "discipline": "art",
       "kind": "module",
-      "summary": "Design and create your own stylised 3D game character. Digital sculpting in ZBrush, the industry standard, is different from box modelling: it takes time and practice, but it lets you turn almost any creative idea into a 3D asset. You go through the full pipeline: reference research, character design and storytelling, sculpting the anatomy, retopology in Maya, baking texture maps in Substance Painter, and bringing the finished character into Maya and Unity. A drawing tablet is highly recommended.",
+      "summary": "You design a stylised character and sculpt it in ZBrush. Sculpting feels very different from box modelling and takes practice, but once it clicks you can build almost anything you can draw.\n\nAfter the sculpt you retopologise in Maya, bake maps in Substance Painter and get the character into Unity. A drawing tablet makes a big difference.",
       "tools": [
         "ZBrush",
         "Maya",
@@ -742,7 +742,7 @@
       "ec": 5,
       "discipline": "des",
       "kind": "module",
-      "summary": "A series of game design bootcamps. Each one introduces a topic from game design theory, followed by a game jam where you build a prototype alone or in a team, and a playtest where you play and discuss each other's games. You learn what makes gameplay feel fair and engaging, what matters in a prototype, how to design for different types of player interaction, and how to set up playtests and use what they tell you. The module builds on Design Fundamentals.",
+      "summary": "Theory, game jam, playtest. Repeat. Each bootcamp ends with everyone playing and taking apart each other's prototypes. Builds on Design fundamentals.",
       "tools": [
         "Unity",
         "Miro",
@@ -771,7 +771,7 @@
       "ec": 5,
       "discipline": "des",
       "kind": "module",
-      "summary": "Create an immersive branching story. In bootcamps on storytelling, dialogue writing, voice and soundscape recording, adaptive audio, non-linear level design and dynamic UI, you work on group exercises and on your own story, with project weeks in between to focus on it. You end with a complete interactive story in a narrative tool such as Arcweave or Twine, and one scene of that story built in Unity, with your own story, dialogue, voice-over and key audio. The module builds on Design Fundamentals.",
+      "summary": "A branching story of your own, with one scene of it built in Unity.\n\nThe story lives in a tool such as Twine or Arcweave. For the Unity scene you write the dialogue, record the voices and make the key sound yourself. Bootcamps on writing, audio and non-linear level design alternate with project weeks for your own story. Builds on Design fundamentals.",
       "tools": [
         "Arcweave",
         "Twine",
@@ -803,7 +803,7 @@
       "ec": 5,
       "discipline": "eng",
       "kind": "module",
-      "summary": "Your imaginary client has the next big idea: a roguelike dungeon crawler with procedurally generated levels and pathfinding. In this module you learn what algorithms are, which data structures are commonly used to implement them, and practical tools to analyse, develop and test them. You implement and apply common list, dictionary and graph algorithms, learn to recognise them in other software, and become a better problem solver. The course is taught in Unity, but what you learn applies to any programming language.",
+      "summary": "A client wants a roguelike dungeon crawler with random levels and enemies that find their way to you. That needs algorithms.\n\nYou implement list, dictionary and graph algorithms such as pathfinding, choose the right data structure for each job, and learn to test and debug them. You work in Unity and C#, but it carries over to any language.",
       "tools": [
         "Unity",
         "C#"
@@ -830,7 +830,7 @@
       "ec": 5,
       "discipline": "eng",
       "kind": "module",
-      "summary": "Learn how the real-time rendering pipeline works, the technology behind practically every game, and write your own vertex and fragment shaders in HLSL for Unity's Universal Render Pipeline. A large part of the module is the maths behind 3D graphics: vectors, dot and cross products, matrices, rotations and coordinate spaces. You also apply that maths to procedural meshes and textures and custom movement. The module prepares you for the C++ and OpenGL rendering modules in year 2.",
+      "summary": "Every surface in a game, metal or water or lava, is drawn by a shader. You write your own vertex and fragment shaders in HLSL for Unity's Universal Render Pipeline.\n\nExpect maths: vectors, dot and cross products, matrices and coordinate spaces. You also use it for procedural meshes and textures. This module prepares you for the C++ and OpenGL modules in year 2.",
       "tools": [
         "Unity",
         "HLSL",
@@ -861,7 +861,7 @@
       "ec": 5,
       "discipline": "pro",
       "kind": "professional",
-      "summary": "Builds on Core Skills 1 with more in-depth methods and theories. The first workshop series is about working in multidisciplinary teams: a post-mortem of your first group project, team communication, conflict management, intercultural communication, ethical responsibility and cooperation. The second series is a three-week research challenge in which you practise analytical thinking, fact-checking, lateral and divergent thinking, and decision-making. You end with personal strategies for better teamwork and a more structured approach to problem solving.",
+      "summary": "First you look back at your first group project: what went wrong in the team, and why. Workshops on communication, working across cultures and ethics follow.\n\nThen comes a three-week research challenge. You practise checking facts, thinking from different angles and making decisions as a group.",
       "tools": [],
       "exchange": true,
       "details": {
@@ -884,7 +884,7 @@
       "ec": 5,
       "discipline": "pro",
       "kind": "professional",
-      "summary": "This module makes the creative industry tangible. You contact a creative company yourself, such as a game studio, design agency or digital production company, and arrange a visit, alone or with a small group of fellow students. There you see the work environment and talk with professionals about their daily work, careers and what they wish they had known as students. Afterwards you record a reflective podcast of at most five minutes about what you saw, what you learned and how it shapes your plans.",
+      "summary": "You find a creative company yourself and go and visit it, alone or with a few classmates.\n\nYou ask the people there what their work is really like and what they wish they had known as a student. Afterwards you make a podcast of at most five minutes about what you saw and what it means for your plans.",
       "tools": [],
       "exchange": true,
       "details": {
@@ -908,7 +908,7 @@
       "ec": 5,
       "discipline": "pro",
       "kind": "project",
-      "summary": "Your second group project. In a team of four to six students you make a mobile game in Unity that can be played from main menu to final scene in 3 to 5 minutes, with touch controls. The game has to run as a web build on a phone, for example via itch.io, so optimisation matters; extra builds such as an Android APK can earn a higher grade. You make your own art, audio and code; free external assets are allowed for secondary content when your teachers approve them and you credit them. Over three full-time weeks you present your progress in weekly sprint reviews, guided by two content teachers and a core skills teacher.",
+      "summary": "In your second group project you make a mobile game in Unity with touch controls, in three full-time weeks with four to six students.\n\nIt has to run as a web build on a phone, for example on itch.io, so performance matters. An extra Android build can raise your grade. As in Project Frontiers, the main art, sound and code are your own, and you show progress in weekly sprint reviews.",
       "tools": [
         "Unity",
         "itch.io"
@@ -935,7 +935,7 @@
       "ec": 5,
       "discipline": "art",
       "kind": "module",
-      "summary": "Procedural workflows are now standard in game engines and in film VFX. In this module you learn to make node-based PBR materials in Substance 3D Designer that you can adjust and reuse, a skill that helps technical artists, environment artists and anyone who wants more versatile workflows. You build a floating, circular diorama in Unity HDRP that shows at least four of your own substance materials on an architectural structure and blended ground surfaces.",
+      "summary": "Game engines and film VFX studios use procedural materials everywhere, because you can tweak and reuse them. You make your own node-based PBR materials in Substance 3D Designer.\n\nTo show them off you build a floating, round diorama in Unity HDRP, with at least four of your materials on a building and on the ground around it.",
       "tools": [
         "Substance 3D Designer",
         "Unity HDRP",
@@ -964,7 +964,7 @@
       "ec": 5,
       "discipline": "art",
       "kind": "module",
-      "summary": "Learn to create 3D character animation in Autodesk Maya, using the Graph Editor to refine timing, spacing and movement through keyframes and motion curves. You learn the animation principles, body mechanics and weight shifts, and how to give a character personality through movement. You record your own video references to find the key poses, and you build a coherent set of looping animations for one character, implemented in Unity.",
+      "summary": "Walk, jump, attack, idle. You animate a set of loops for your own character in Maya and put them in Unity.\n\nYou film yourself as reference, find the key poses and refine timing in the Graph Editor until the movement has weight. The animation principles come back in every cycle.",
       "tools": [
         "Maya",
         "PureRef",
@@ -994,7 +994,7 @@
       "ec": 5,
       "discipline": "des",
       "kind": "module",
-      "summary": "Learn to think in systems: resources, rules and states, and how simple parts combine into complex and sometimes unplanned behaviour. You balance game economies with Machinations and spreadsheets, and build technical prototypes in Unity with state machines and Unity Events. The module has three assignments: a virtual pet with a personality of its own, a progression game, and a sandbox game that invites players to experiment and create.",
+      "summary": "Three assignments: a virtual pet with a mind of its own, a progression game, and a sandbox where players experiment.\n\nBehind each one is a system of resources, rules and states. You balance it with Machinations and spreadsheets and build it in Unity with state machines and events. Sometimes simple rules do things you did not plan, and that is part of the lesson.",
       "tools": [
         "Unity",
         "Machinations",
@@ -1022,7 +1022,7 @@
       "ec": 5,
       "discipline": "des",
       "kind": "module",
-      "summary": "Learn to create cutscenes and cinematic gameplay. In bootcamps on cinematics, Cinemachine, Timeline and environmental storytelling you get hands-on demonstrations and challenges, with project weeks in between to work on your own scene. You end with a 2 to 3 minute cinematic scene in Unity that blends gameplay and cutscenes, based on your own visual research. The module builds on Interactive Storytelling.",
+      "summary": "You make a 2 to 3 minute scene in Unity that switches between gameplay and cutscene.\n\nBootcamps cover Cinemachine, Timeline and telling a story through the environment, with project weeks in between for your own scene. It starts from your own visual research. Builds on Interactive Storytelling.",
       "tools": [
         "Unity",
         "Timeline",
@@ -1050,7 +1050,7 @@
       "ec": 5,
       "discipline": "eng",
       "kind": "module",
-      "summary": "Making code work is only part of programming. In real projects code also has to be flexible, reusable, readable and robust, and that is where software architecture comes in. You learn to visualise code structure with UML, use design patterns such as service locator, command, class-based state machines and strategy in an event-based project, write unit tests, and review code with your peers. You build a dungeon crawler in Unity that meets a set of architecture requirements.",
+      "summary": "Code that works is not the same as code your team can still work with in six months.\n\nYou build a dungeon crawler in Unity that meets a list of architecture requirements. On the way you draw UML, apply design patterns such as command, strategy and state machines, write unit tests and review each other's code.",
       "tools": [
         "Unity",
         "C#",
@@ -1078,7 +1078,7 @@
       "ec": 5,
       "discipline": "eng",
       "kind": "module",
-      "summary": "Build your own simple 3D rendering engine from the ground up in C++ and OpenGL, and learn how the graphics pipeline works under the hood. You start with C++ fundamentals and memory management, then work through OpenGL setup, 3D transformations and a camera, the ambient-diffuse-specular lighting model, textures and normal mapping, and post-processing with framebuffers. Later bootcamps touch on geometry shaders, terrain generation and Lua scripting. The module prepares you for roles in game development, simulation and graphics programming.",
+      "summary": "Your own small 3D engine, in C++ and OpenGL.\n\nFirst C++ and memory management, then a camera, lighting, textures with normal maps and post-processing. Later bootcamps go into geometry shaders, terrain generation and Lua scripting. Useful if you aim for graphics programming, in games or in simulation.",
       "tools": [
         "C++",
         "OpenGL",
@@ -1109,7 +1109,7 @@
       "ec": 5,
       "discipline": "pro",
       "kind": "professional",
-      "summary": "Builds on the first year with more in-depth methods for professional work. In the first workshop series, Pitch & Present, you learn to adapt your message to different audiences with storytelling, persuasion and presentation techniques. The second series is about business thinking: what it takes to publish a digital product on platforms such as Steam or itch.io, including a financial and platform plan, a value proposition and market research, and the buyer journey and networking. You apply both in Project Kickstart.",
+      "summary": "Pitching, and the business side of releasing a game on Steam or itch.io. You use both straight away in Project Kickstart.",
       "tools": [],
       "exchange": true,
       "details": {
@@ -1132,7 +1132,7 @@
       "ec": 5,
       "discipline": "pro",
       "kind": "professional",
-      "summary": "Prepare for your internship. You turn your ambitions into clear internship learning objectives and activities that create value for you and for a company, and you research companies to build a focused list of where to apply. You write a tailored CV and cover letter, assemble your portfolio, and practise job interviews, both as interviewer and as candidate, ending with a mock interview with an industry professional.",
+      "summary": "Getting ready for your internship. You decide what you want to learn there and which companies fit, and you make a shortlist.\n\nYour CV and cover letter are written for those companies. You, then finish your portfolio and practise interviews from both sides of the table. You end with a mock interview with someone from the industry.",
       "tools": [],
       "exchange": true,
       "details": {
@@ -1156,7 +1156,7 @@
       "ec": 5,
       "discipline": "pro",
       "kind": "project",
-      "summary": "Your team acts as entrepreneurs looking for funding for an interactive digital product. In three full-time weeks you build a prototype, or vertical slice, that shows the final style and quality, and you analyse whether the product can grow into a profitable company: target group, competitors, costs and revenue, and a marketing strategy. The focus is on a realistic, promising idea that could be ready for market within a year, presented in a way that sells. The strongest teams pitch to industry professionals in a Dragons' Den.",
+      "summary": "Your team are entrepreneurs who need investors. In three full-time weeks you build a vertical slice that shows the final look and quality of your product.\n\nYou also work out whether it can become a business: target group, competitors, costs, revenue and marketing. The best teams pitch to people from the industry in a Dragons' Den.",
       "tools": [
         "Unity"
       ],
@@ -1181,7 +1181,7 @@
       "ec": 5,
       "discipline": "art",
       "kind": "module",
-      "summary": "Building on Art Fundamentals, Environmental Art and Procedural Art, you independently create an engaging, interactive environment seen from a first-person perspective. It centres on a hero building you model yourself, such as a lighthouse, ruined chapel or research outpost, with an arrival path that reveals it, a hero interaction you script, and weather, effects and animation that bring the world to life. Bootcamps cover scene architecture, reveals, lighting for mood and navigation, environmental motion, storytelling details, polish and testing.",
+      "summary": "A lighthouse, a ruined chapel, a research outpost. You model a hero building, build the world around it and let the player discover it in first person.\n\nYou design the path that reveals the building, script one key interaction, and add weather, effects and animation. Bootcamps cover lighting for mood, polish and testing. Builds on Art fundamentals, Environmental Art and Procedural Art.",
       "tools": [
         "Maya",
         "Unity"
@@ -1208,7 +1208,7 @@
       "ec": 5,
       "discipline": "art",
       "kind": "module",
-      "summary": "Rigging gives animators the controls they need to move a 3D model. In this technical art module you rig a character in Maya: you build a skeleton of joints with correct orientation, set up forward and inverse kinematics, create clean animation controls with proper naming, and skin the mesh so it deforms well, before testing the rig in Unity.",
+      "summary": "You rig a character in Maya so an animator can move it, and test the rig in Unity.",
       "tools": [
         "Maya",
         "Unity"
@@ -1233,7 +1233,7 @@
       "ec": 5,
       "discipline": "des",
       "kind": "module",
-      "summary": "Redesign an existing, non-gamified app of your choice so that people keep coming back to it. That means more than new icons or a leaderboard: using the Octalysis framework and theory on motivation and behaviour, such as white-hat and black-hat gamification and the Fogg behaviour model, you design mechanisms like time-limited events, reward structures and engagement loops. You research your users, set behavioural goals, build and test a prototype with peers and users, and show the app before and after.",
+      "summary": "Take an app nobody opens twice and redesign it so people come back. New icons and a leaderboard are not enough.\n\nYou research your users, set goals for their behaviour and use the Octalysis framework and the Fogg behaviour model to design rewards, events and loops. You test your prototype with real users and show the app before and after.",
       "tools": [
         "Unity",
         "Figma",
@@ -1259,7 +1259,7 @@
       "ec": 5,
       "discipline": "des",
       "kind": "module",
-      "summary": "Take narrative design into a new dimension with virtual and mixed reality headsets, technologies with big opportunities in training, education and entertainment and real design challenges. You start in the XR Lab to experience what the technology can and cannot do. Then you pick a real case from companies and research groups in education and training, healthcare or the cultural sector, and create a proof of concept based on user research, interaction design, prototyping and testing.",
+      "summary": "You start in the XR Lab, trying out what VR and mixed reality headsets can and cannot do.\n\nThen you pick a real case from a company or research group, in education, healthcare or culture, and design a proof of concept for it. User research, prototypes and tests decide where it goes.",
       "tools": [
         "Unity",
         "XR headsets"
@@ -1286,7 +1286,7 @@
       "ec": 5,
       "discipline": "eng",
       "kind": "module",
-      "summary": "Learn the networking technology behind online multiplayer games and many other connected media products. You start with TCP and UDP sockets, serialisation and application protocols, and also look at higher-level tools such as Unity's Netcode for GameObjects and HTTP requests. You design, document and build at least one client/server multiplayer game, with a Unity client and possibly a C# console server, focusing on turn-based games and robust server code.",
+      "summary": "Multiplayer games depend on networking. You start at the bottom with TCP and UDP sockets, serialisation and your own protocol, and also try higher-level tools such as Netcode for GameObjects.\n\nYou build at least one turn-based client/server game, with a Unity client and possibly a C# console server.",
       "tools": [
         "Unity",
         "C#",
@@ -1319,7 +1319,7 @@
       "ec": 5,
       "discipline": "eng",
       "kind": "module",
-      "summary": "Choose your own path. You pick one sufficiently complex, engine-related feature, such as a deferred rendering pipeline, collision detection, visibility culling or a ray tracer, and research, implement, test and assess it. You build your own benchmark tools, collect data under fixed conditions and compare against a baseline, and you summarise your research, charts and analysis on the Git wiki page of your implementation. Your feature proposal is approved before you start.",
+      "summary": "You pick one engine feature yourself, for example deferred rendering, collision detection, visibility culling or a ray tracer, and get your proposal approved.\n\nThen you research it, build it and measure it. You write your own benchmark tools and compare against a baseline under fixed conditions. Results, charts and analysis go on the wiki page of your Git repository.",
       "tools": [
         "C++",
         "C#",
@@ -1369,7 +1369,7 @@
       "ec": 5,
       "discipline": "pro",
       "kind": "professional",
-      "summary": "Strong creative professionals can explain why and how they make things. Around the time you apply for your internship, you work on two small, self-directed projects that fill the gaps you see in your portfolio for a particular employer, role or industry. For each one you set a goal, plan, do applied research, design and develop, and reflect, and you document the journey in a devlog. You end with two portfolio items backed by an honest, professional account of how you made them.",
+      "summary": "Which piece is missing from your portfolio for the company you want to work for? You make it, twice.\n\nYou run two small projects of your own. For each one you set a goal, research, build and reflect, and keep a devlog. You end with two portfolio pieces and a clear story of how you made them.",
       "tools": [],
       "exchange": true,
       "details": {
@@ -1393,7 +1393,7 @@
       "ec": 5,
       "discipline": "pro",
       "kind": "project",
-      "summary": "The big group project of year 2: your team works with an external client on their assignment. At an on-site kick-off the clients pitch their assignments, and you form a team of up to six students and choose a client. You communicate with the client every week for feedback and user tests, and you promote and set up your product at the client's event or exhibition. Each project class is guided by two content teachers with complementary skills and a core skills teacher.",
+      "summary": "Year 2 ends with a real client. At the kick-off the clients pitch their assignments, you form a team of up to six and choose one.\n\nYou meet the client every week for feedback and user tests. You also promote the product, and at the end you set it up at the client's event or exhibition.\n\nEach project class has two content teachers with different specialities and a core skills teacher.",
       "tools": [
         "Unity"
       ],
@@ -1418,7 +1418,7 @@
       "ec": 5,
       "discipline": "ele",
       "kind": "elective",
-      "summary": "Learn Unreal Engine by translating what you already know from Unity into Unreal workflows. Like Unity Fundamentals, it is hands-on: world building, assets, materials, lighting and post-processing, Blueprints, UMG for user interfaces, profiling and optimisation, and publishing. You build a first-person walking simulator in Unreal, with all the logic in Blueprints, as a portfolio piece in a second engine. That foundation helps during your internship, IMT&S and minor.",
+      "summary": "You already know Unity. Here you learn how the same work is done in Unreal, from world building to publishing a build.\n\nYou build a first-person walking simulator with all the logic in Blueprints. A second engine on your portfolio helps when you look for an internship.",
       "tools": [
         "Unreal Engine 5",
         "Blueprints",
@@ -1449,7 +1449,7 @@
       "ec": 5,
       "discipline": "ele",
       "kind": "elective",
-      "summary": "An introduction to the skills and mindset of music production. You learn how sound behaves, how audio tools work and how creative decisions affect what the listener hears, as a foundation for sound design, game audio, music and interactive media. The course opens with three weeks of self-study (Ableton's online Learning Music and Learning Synths courses), followed by bootcamps on drum programming, arrangement, melody and harmony, sound design and remixing.",
+      "summary": "You start with three weeks of self-study in Ableton's free Learning Music and Learning Synths courses. Then the bootcamps start: drum programming, arrangement, melody and harmony, sound design and remixing.\n\nYou end with at least two finished tracks. What you learn here is the base for game audio and sound design.",
       "tools": [
         "Ableton Live"
       ],
@@ -1473,7 +1473,7 @@
       "ec": 30,
       "discipline": "pro",
       "kind": "internship",
-      "summary": "Twenty weeks (100 working days) at a company whose work overlaps with CMGT, such as a game studio or another creative media company, in the Netherlands or abroad. You write an internship plan with your own learning goals, work on real projects with a company coach, and keep in touch with a Saxion internship coach, who visits the company. Halfway through you share your experiences at a return session at Saxion. The internship focuses on four competences: communication, technical research and analysis, learning and reflecting, and an enterprising attitude.",
+      "summary": "Twenty weeks, 100 working days, at a game studio or another creative media company, in the Netherlands or abroad.\n\nAn internship plan with your own learning goals comes first. You then work on real projects with a coach at the company. A Saxion coach visits you there. Halfway through you come back to Saxion for a day to share experiences with other interns.",
       "tools": [
         "Industry"
       ],
@@ -1497,7 +1497,7 @@
       "ec": 30,
       "discipline": "pro",
       "kind": "minor-slot",
-      "summary": "Choose a minor that deepens or broadens your profile: one of CMGT's own minors (Skilled, Creative Design & Technology or Beginning Serious Game Design), another Saxion minor, or a minor elsewhere in the Netherlands or abroad.",
+      "summary": "One semester of your own choice. All options are on the minors page.",
       "tools": [],
       "exchange": false,
       "details": {
@@ -1514,7 +1514,7 @@
       "ec": 30,
       "discipline": "pro",
       "kind": "project",
-      "summary": "Immersive Technologies & Storytelling (IMT&S) is the first semester of your graduation phase. You join the IMT&S learning community at Saxion's XR Lab and work in interdisciplinary teams, with artists, designers, engineers and students from other disciplines, on complex assignments for real clients. Applied research is part of the work: you research to inform, support and evaluate your team's decisions, apply what you know in unfamiliar situations, and share new knowledge about emerging technology. A team coach guides the project and a research coach guides your research.",
+      "summary": "The first semester of your graduation year. You join the Immersive Technologies & Storytelling (IMT&S) community at Saxion's XR Lab and work for real clients, in teams with students from other programmes.\n\nResearch is part of the job. You use it to make and test your team's decisions, and you share what you learn about new technology. A team coach guides the project, a research coach your research.\n\nIMT&S and the graduation internship are graded separately. Together they show the level you graduate at.",
       "tools": [],
       "exchange": false,
       "details": {
@@ -1536,7 +1536,7 @@
       "ec": 30,
       "discipline": "pro",
       "kind": "graduation",
-      "summary": "The second half of your graduation year: a semester-long graduation assignment that fits your professional ambitions, at a company, for freelance clients, in a research group such as the XR Lab, or in your own company. You develop a product or service for a real problem, prototype, test and iterate on it with feedback, and document and reflect on your process. The focus is on professional autonomy: working independently, making well-considered decisions and taking ownership, as the step from student to junior professional. A graduation teacher supervises you, and you meet regularly in a graduation circle of 10 to 12 students.",
+      "summary": "The last semester. You take on a graduation assignment that fits where you want to go: at a company, for your own clients, in a research group such as the XR Lab, or in your own company.\n\nYou build a product or service for a real problem and test and improve it until it works. Nobody tells you what to do next. You decide, and you explain why. A graduation teacher supervises you, and every few weeks you meet in a group of 10 to 12 graduates.",
       "tools": [],
       "exchange": false,
       "details": {
@@ -1565,7 +1565,7 @@
         "spring"
       ],
       "exchange": true,
-      "summary": "A minor for students with a more creative, less technical background, open to exchange students.\n\nYou learn to use technology to solve problems and build playful, useful products.\n\nThe minor has four courses: Design Thinking, where you design a digital product with the Double Diamond model and real users; Programming in Processing; Incredible Machines, where you build an interactive physical machine with Arduino, sensors, motors, 3D printing and laser cutting in the FabLab; and Showcase, a ten-week individual project in which you make your own game, app or interactive installation.",
+      "summary": "A minor for students with a more creative, less technical background. Exchange students are welcome.\n\nYou use technology to build playful, useful things. In Design Thinking you design a digital product with real users. In Programming you learn Processing. In Incredible Machines you build an interactive machine with Arduino, sensors and motors in the FabLab. The minor ends with Showcase, ten weeks to make your own game, app or installation.",
       "tools": [
         "Processing",
         "Arduino",
@@ -1609,7 +1609,7 @@
         "spring"
       ],
       "exchange": true,
-      "summary": "Create a fun, challenging and immersive 3D serious game with a serious message: a game that raises awareness, breaks behavioural patterns, teaches motor skills or conditions a player.\n\nYou learn game development in Unity, 3D modelling and texturing in Maya, animation, scripting, storytelling, UI, sound and level design, and gamification.\n\nThe minor is taught in English and needs no prior knowledge; experience with graphic software or programming helps. You need a good laptop, preferably with a dedicated graphics card.",
+      "summary": "You make a 3D serious game, a game that raises awareness, changes habits or teaches a skill, and is still fun to play.\n\nYou learn Unity, modelling and texturing in Maya, scripting, level design and gamification. No experience needed, although graphic software or some programming helps. Taught in English. Bring a good laptop, ideally with a separate graphics card.",
       "tools": [
         "Unity",
         "Maya"
@@ -1658,7 +1658,7 @@
         "spring"
       ],
       "exchange": false,
-      "summary": "Nearly half of the people in the creative industries work as freelancers, and they need a strong portfolio and a lot of self-discipline.\n\nIn this minor you play a freelancer who has been hired for a product that needs exactly the skills you want to master.\n\nYou choose a skillset related to CMGT and work through the Double Diamond phases (discover, define, develop, deliver): you research the workflow, tools and knowledge, design and build your product, and collect feedback from experts.\n\nYour coach acts as the client and monitors your planning, quality and progress. The result is outstanding portfolio content.",
+      "summary": "Nearly half of the people in the creative industries work freelance. They live off their portfolio and their self-discipline.\n\nIn this minor you are a freelancer, hired for a product that needs exactly the skill you want to master. You research how professionals do it, build the product, and get feedback from experts. Your coach plays the client and keeps an eye on your planning and quality.",
       "tools": [],
       "details": {
         "learningGoals": [
@@ -1878,7 +1878,7 @@
       "discipline": "pro",
       "kind": "minor-course",
       "minorOf": "minor-bsgd",
-      "summary": "Built on Unity Fundamentals and taught in the same bootcamp format, this module covers the programming side of Unity. You learn the basics of C# (variables, control structures, methods and classes), Unity's component-based way of programming, and the vector maths and physics behind movement, collisions and interactions. You design and build a simple 3D game of your own and write all the scripts that make it work.",
+      "summary": "You write every script of your own small 3D game in Unity.\n\nThe module runs in the same bootcamp format as Unity fundamentals. You learn C# and Unity's component system. And you learn the vector maths and physics that make things move and collide.",
       "tools": [
         "Unity",
         "C#",
