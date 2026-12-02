@@ -1,7 +1,7 @@
 {
   "version": 1,
   "academicYear": "2026-2027",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "links": {
     "saxionCatalogue": "https://www.saxion.edu/course-catalogue/2026-2027/bachelor?program=12ce2a65-bfe0-11e7-8a09-005056bc19a8",
     "saxionCourse": "https://www.saxion.edu/course-catalogue/2026-2027/bachelor?program=12ce2a65-bfe0-11e7-8a09-005056bc19a8&course={saxionId}"
@@ -610,7 +610,7 @@
       "ec": 5,
       "discipline": "pro",
       "kind": "professional",
-      "summary": "Core Skills helps you make the step from secondary school to studying at university level, with good study habits and without too much stress. In semester 1 you work on four professional competences: learning and reflecting, communication, research and analysis, and project-based working. Workshops cover time management and planning, monitoring and documenting your work, evaluation and reflection, project management, conflict management, debating, and running a meeting. During the three-week group project a core skills coach follows your team.",
+      "summary": "The step from secondary school to university is big. Core skills 1 helps you make it without drowning in deadlines.\n\nYou work on planning, documenting your work and reflecting on it, and on working in a project team: meetings, conflicts, debates. During the three-week group project a coach follows your team.",
       "tools": [],
       "exchange": true,
       "details": {
@@ -680,7 +680,7 @@
       "ec": 5,
       "discipline": "art",
       "kind": "module",
-      "summary": "An introduction to the work of an environment artist in the games industry. You work as if you were in an outsource studio: you receive a brief and deliver the way outsource studios do, and your teachers act as creative directors and outsource managers. You design and build the interior and exterior of a building in a Viking village, where the Vikings happen to be frog people. Along the way you learn pre-production and greyboxing, modular kits, modelling, LODs, PBR texturing, trim sheets, optimisation, lighting and post-processing.",
+      "summary": "You build a house in a Viking village, inside and out. The Vikings are frogs.\n\nYour teachers play creative director and outsource manager, and you deliver the way an outsource studio does: blockout first, then a modular kit, then textures, trim sheets and lighting. The result has to run in real time, so you also make LODs and optimise.",
       "tools": [
         "Maya",
         "Blender",
@@ -1346,7 +1346,7 @@
       "ec": 5,
       "discipline": "pro",
       "kind": "professional",
-      "summary": "Core Skills 4 moves towards professional practice and work for external clients. The first workshop series is about media literacy. In the second series you prepare the six-week group project with your team and the client: you analyse the client brief and reframe the problem, do role-based research into context, value, feasibility and ethics, and diverge and converge towards a concept. During the project a core skills coach follows your team, and you reflect on your communication, your role and the ethical impact of your work.",
+      "summary": "Media literacy first. Then you prepare the six-week client project with your team: you take the client's brief apart, research what is feasible and ethical, and work towards a concept.\n\nDuring the project a coach follows your team. You reflect on your communication, your role and the impact of what you make.",
       "tools": [],
       "exchange": true,
       "details": {
@@ -1691,7 +1691,12 @@
       "exchange": true,
       "details": {
         "learningGoals": [
-          "Design a digital product for a real audience with the design thinking process, research and prototyping."
+          "Apply several research methods to explore a problem and empathize with a real, reachable audience of other people.",
+          "Can make sense of the research results to define a design challenge, and capture what you learned in a form someone who never met your audience could design from.",
+          "Apply different ideation methods to generate a range of solutions, and substantiate the selection you make from them.",
+          "Plan and prioritize what to prototype, matching the fidelity of each prototype to the question you need it to answer.",
+          "Apply an iterative way of prototyping, where each iteration is a documented response to something you observed in testing.",
+          "Apply the principles of user experience and user interface design, and substantiate the visual direction you chose against the ones you rejected."
         ],
         "assessment": "Report",
         "studentWork": []
@@ -1714,7 +1719,12 @@
       "exchange": true,
       "details": {
         "learningGoals": [
-          "Program interactive applications in Processing that can communicate with other programs."
+          "Understands the basic concepts of programming: variables, control structure, data structures, syntax, function, use of objects.",
+          "Understands bugs (structural, typos) and knows how to do simple debugging.",
+          "Knows how to; create logic for interaction and event response, make things move and do collision handling.",
+          "Knows how to use libraries in Processing to extend the functionality of Processing.",
+          "Knows how to use the Processing documentation (reference) to investigate how to code certain functionalities.",
+          "Knows how to communicate with web services (API’s) through REST, JSON, OSC and Serial communication protocols."
         ],
         "assessment": "Digital exam",
         "studentWork": []
@@ -1738,7 +1748,10 @@
       "exchange": true,
       "details": {
         "learningGoals": [
-          "Build an interactive physical product with sensors, actuators, Arduino and rapid prototyping."
+          "Create an interactive machine by applying electronics, 3D printing, and laser cutting.",
+          "Can substantiate the creative and technological choices with experiments, prototypes, charts, diagrams and sketches.",
+          "Understand and explain how the technology that controls the interactivity of your incredible machine works.",
+          "Document and reflect on your learning process in this course."
         ],
         "assessment": "Presentation",
         "studentWork": []
@@ -1759,7 +1772,10 @@
       "exchange": true,
       "details": {
         "learningGoals": [
-          "Extend your creative and technical skills in a product of your own, document the process and publish it in an online portfolio."
+          "Extend your creative knowledge and skills by creating an interactive product.",
+          "Extend your technical knowledge and skills by creating an interactive product.",
+          "Make an online portfolio item of your final product.",
+          "Document your learning process."
         ],
         "assessment": "Assessment of your product, process report and online portfolio",
         "studentWork": []
