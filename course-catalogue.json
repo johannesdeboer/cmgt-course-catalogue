@@ -1442,7 +1442,8 @@
         ],
         "assessment": "You hand in a self-evaluation, a screenshot of your game running full screen in a build, and a video of at most 15 minutes that shows a working build and explains the score you gave yourself on each criterion. Nine criteria count one point each (project and scene structure, assets, terrain, materials, lighting, Blueprints, UMG and optimisation), plus one point for a complete hand-in.",
         "studentWork": []
-      }
+      },
+      "format": "Bootcamp"
     },
     "music-production-fundamentals": {
       "name": "Music production fundamentals",
