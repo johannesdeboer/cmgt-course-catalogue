@@ -479,7 +479,7 @@
     "music-production-fundamentals"
   ],
   "defaultCourseImage": {
-    "url": "https://www.cmgtsaxion.nl/stage01/wp-content/uploads/2026/12/header-cmgt-creative-media-and-game-technologies-1024x512.webp"
+    "url": "https://www.cmgtsaxion.nl/wp-content/uploads/2026/12/header-cmgt-creative-media-and-game-technologies-1024x512.webp"
   },
   "courses": {
     "art-fundamentals": {
@@ -578,7 +578,7 @@
       "saxionId": "978e4c32-dacd-11ee-811b-005056981b44",
       "ec": 5,
       "discipline": "all",
-      "kind": "module",
+      "kind": "bootcamp",
       "summary": "Every CMGT student starts here, whatever their role. In a few intensive weeks you learn your way around Unity, the engine you use for all of year 1.\n\nYou end with your own third-person walking simulator. The player explores a terrain and collects things or solves puzzles. Ten parts of the game each count for one point.",
       "tools": [
         "Unity"
@@ -1467,8 +1467,7 @@
         ],
         "assessment": "You hand in at least two fully produced tracks (at least one with clear harmony) as 24-bit WAV files, the DAW projects, a short video that explains your most complex synth patch, and a written course evaluation. All work must be original and made during the course. Four criteria (mix quality, sound design and synthesis, music theory, and DAW workflow) each score 0 to 3 points, and every criterion must be at least sufficient. A total of 4 points gives a 6.0, and each extra point adds half a grade point, up to a 10 for 12 points.",
         "studentWork": []
-      },
-      "format": "Bootcamp"
+      }
     },
     "internship-cmgt": {
       "name": "Internship",
@@ -1518,7 +1517,7 @@
       "saxionId": "976def6d-443e-11ef-b1f3-0050561f03f5",
       "ec": 30,
       "discipline": "pro",
-      "kind": "graduation",
+      "kind": "project",
       "summary": "The first semester of your graduation year. You join the Immersive Technologies & Storytelling (IMT&S) community at Saxion's XR Lab and work for real clients, in teams with students from other programmes.\n\nResearch is part of the job. You use it to make and test your team's decisions, and you share what you learn about new technology. A team coach guides the project, a research coach your research.\n\nIMT&S and the graduation internship are graded separately. Together they show the level you graduate at.",
       "tools": [],
       "exchange": false,
