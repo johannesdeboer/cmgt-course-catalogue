@@ -578,7 +578,7 @@
       "saxionId": "978e4c32-dacd-11ee-811b-005056981b44",
       "ec": 5,
       "discipline": "all",
-      "kind": "bootcamp",
+      "kind": "module",
       "summary": "Every CMGT student starts here, whatever their role. In a few intensive weeks you learn your way around Unity, the engine you use for all of year 1.\n\nYou end with your own third-person walking simulator. The player explores a terrain and collects things or solves puzzles. Ten parts of the game each count for one point.",
       "tools": [
         "Unity"
