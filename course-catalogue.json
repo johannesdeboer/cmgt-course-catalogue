@@ -490,7 +490,7 @@
       "ec": 5,
       "discipline": "art",
       "kind": "module",
-      "summary": "You model, texture and light a 3D diorama of a room, and get it running in Unity at a quality a game studio would accept.\n\nBefore you open Maya you collect references and make a concept sheet, because game artists also have to explain their ideas to the rest of the team. Then you model in Maya, unwrap the UVs, texture in Substance 3D Painter and light the scene in Unity.",
+      "summary": "In the games industry, game artists, whether working in 2D or 3D, are responsible for producing assets that visually enrich the games they are developing. Some artists are also tasked with communicating art-related ideas to the team and other stakeholders. This course aims to teach students how to produce art assets, with a focus on 3D art assets, as most modern games rely on them. Additionally, we will teach skills useful for communicating ideas for assets using various techniques, such as creating art briefs, and concept sheets. Examples from previous years in Figure 1 and 2.",
       "tools": [
         "Maya",
         "Substance 3D Painter",
