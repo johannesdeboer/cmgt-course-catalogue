@@ -1113,7 +1113,7 @@
       "saxionId": "27cdd851-0b0c-11f0-967e-0050561f03f5",
       "ec": 5,
       "discipline": "pro",
-      "kind": "professional",
+      "kind": "project",
       "summary": "Pitching, and the business side of releasing a game on Steam or itch.io. You use both straight away in Project Kickstart.",
       "tools": [],
       "exchange": true,
@@ -1127,7 +1127,8 @@
         ],
         "assessment": "You keep a Learning Portfolio (PDF) with the assignments from weeks 1–3 and 7–9, your group project reflection and three self-assessments. Your teachers give the final assessment per competence: communication (15 points), learn and reflect (10), research and analysis (25), entrepreneurial skills (40) and project-based working (10).",
         "studentWork": []
-      }
+      },
+      "format": "Workshop"
     },
     "pbp-3": {
       "name": "Personal branding & Portfolio 3",
