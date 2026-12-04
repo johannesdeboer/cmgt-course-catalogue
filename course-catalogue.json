@@ -1467,7 +1467,8 @@
         ],
         "assessment": "You hand in at least two fully produced tracks (at least one with clear harmony) as 24-bit WAV files, the DAW projects, a short video that explains your most complex synth patch, and a written course evaluation. All work must be original and made during the course. Four criteria (mix quality, sound design and synthesis, music theory, and DAW workflow) each score 0 to 3 points, and every criterion must be at least sufficient. A total of 4 points gives a 6.0, and each extra point adds half a grade point, up to a 10 for 12 points.",
         "studentWork": []
-      }
+      },
+      "format": "Bootcamp"
     },
     "internship-cmgt": {
       "name": "Internship",
