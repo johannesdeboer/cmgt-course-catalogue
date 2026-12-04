@@ -635,7 +635,7 @@
       "saxionId": "998fa482-dace-11ee-811b-005056981b44",
       "ec": 5,
       "discipline": "pro",
-      "kind": "professional",
+      "kind": "module",
       "summary": "Who is hiring in the creative industry, and what do they ask from a junior? You find out by going through vacancies, job sites and the portfolios of people already working there.\n\nYou also interview a senior student about their internship, think about what you are good at and where you want to go, and put your first online portfolio live.",
       "tools": [],
       "exchange": true,
@@ -648,7 +648,8 @@
         ],
         "assessment": "You hand in a Learning Log (one PDF or .docx) with the homework of five workshops. Each part is graded with the rubric: orientation on the creative industry (20%), goal setting (20%), your online presence (30%), visiting internship midterm presentations (15%) and learning from senior students (15%). You pass with a total score of 5.5 or higher.",
         "studentWork": []
-      }
+      },
+      "format": "Workshop"
     },
     "project-frontiers": {
       "name": "Project Frontiers",
