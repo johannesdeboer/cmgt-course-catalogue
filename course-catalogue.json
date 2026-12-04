@@ -1365,7 +1365,8 @@
         ],
         "assessment": "You keep a Learning Portfolio (PDF) with the workshop assignments, your group project reflection and self-assessments. Your teachers give the final assessment per competence.",
         "studentWork": []
-      }
+      },
+      "format": "Workshop"
     },
     "pbp-4": {
       "name": "Personal branding & Portfolio 4",
