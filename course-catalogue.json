@@ -612,7 +612,7 @@
       "saxionId": "fd293188-dacd-11ee-811b-005056981b44",
       "ec": 5,
       "discipline": "pro",
-      "kind": "professional",
+      "kind": "module",
       "summary": "The step from secondary school to university is big. Core skills 1 helps you make it without drowning in deadlines.\n\nYou work on planning, documenting your work and reflecting on it, and on working in a project team: meetings, conflicts, debates. During the three-week group project a coach follows your team.",
       "tools": [],
       "exchange": true,
@@ -625,7 +625,8 @@
         ],
         "assessment": "You keep a Learning Portfolio (one PDF) with the workshop assignments from weeks 4–6 and 10–12, your group project reflection and three self-assessments. Formative assessments after each block of individual project weeks tell you where you stand. After the group project your teachers give the final assessment per competence.",
         "studentWork": []
-      }
+      },
+      "format": "Workshop"
     },
     "pbp-1": {
       "name": "Personal Branding & Portfolio 1",
