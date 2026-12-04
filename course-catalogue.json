@@ -1113,7 +1113,7 @@
       "saxionId": "27cdd851-0b0c-11f0-967e-0050561f03f5",
       "ec": 5,
       "discipline": "pro",
-      "kind": "project",
+      "kind": "module",
       "summary": "Pitching, and the business side of releasing a game on Steam or itch.io. You use both straight away in Project Kickstart.",
       "tools": [],
       "exchange": true,
