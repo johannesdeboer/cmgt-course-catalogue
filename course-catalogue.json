@@ -1543,7 +1543,7 @@
       "testCode": "T.50474",
       "saxionId": "1e94d18e-625d-11e8-a6c3-005056bc19a7",
       "ec": 30,
-      "discipline": "pro",
+      "discipline": "all",
       "kind": "graduation",
       "summary": "The last semester. You take on a graduation assignment that fits where you want to go: at a company, for your own clients, in a research group such as the XR Lab, or in your own company.\n\nYou build a product or service for a real problem and test and improve it until it works. Nobody tells you what to do next. You decide, and you explain why. A graduation teacher supervises you, and every few weeks you meet in a group of 10 to 12 graduates.",
       "tools": [],
