@@ -915,7 +915,7 @@
       "testCode": "T.56344",
       "saxionId": "a35a851c-eda1-11ee-a4ae-0050561f03f5",
       "ec": 5,
-      "discipline": "pro",
+      "discipline": "projects",
       "kind": "project",
       "summary": "In your second group project you make a mobile game in Unity with touch controls, in three full-time weeks with four to six students.\n\nIt has to run as a web build on a phone, for example on itch.io, so performance matters. An extra Android build can raise your grade. As in Project Frontiers, the main art, sound and code are your own, and you show progress in weekly sprint reviews.",
       "tools": [
