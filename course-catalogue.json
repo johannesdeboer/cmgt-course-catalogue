@@ -661,7 +661,7 @@
       "testCode": "T.56357",
       "saxionId": "2c3a1d47-dad1-11ee-811b-005056981b44",
       "ec": 5,
-      "discipline": "projects",
+      "discipline": "all",
       "kind": "project",
       "summary": "Your first group project, three full-time weeks with four to six students. Together you make a small 3D single-player game in Unity, playable from the main menu to the final scene in 3 to 5 minutes.\n\nThe main content is your own: art, sound, code and text. You may use free assets for secondary things if your teachers agree and you credit them. Every week you show your progress in a sprint review.",
       "tools": [
