@@ -1,7 +1,7 @@
 {
   "version": 1,
   "academicYear": "2026-2027",
-  "updated": "2026-12-04",
+  "updated": "2026-12-08",
   "links": {
     "saxionCatalogue": "https://www.saxion.edu/course-catalogue/2026-2027/bachelor?program=12ce2a65-bfe0-11e7-8a09-005056bc19a8",
     "saxionCourse": "https://www.saxion.edu/course-catalogue/2026-2027/bachelor?program=12ce2a65-bfe0-11e7-8a09-005056bc19a8&course={saxionId}"
@@ -1521,8 +1521,8 @@
       "testCode": "T.57035",
       "saxionId": "976def6d-443e-11ef-b1f3-0050561f03f5",
       "ec": 30,
-      "discipline": "pro",
-      "kind": "project",
+      "discipline": "all",
+      "kind": "graduation",
       "summary": "The first semester of your graduation year. You join the Immersive Technologies & Storytelling (IMT&S) community at Saxion's XR Lab and work for real clients, in teams with students from other programmes.\n\nResearch is part of the job. You use it to make and test your team's decisions, and you share what you learn about new technology. A team coach guides the project, a research coach your research.\n\nIMT&S and the graduation internship are graded separately. Together they show the level you graduate at.",
       "tools": [],
       "exchange": false,
